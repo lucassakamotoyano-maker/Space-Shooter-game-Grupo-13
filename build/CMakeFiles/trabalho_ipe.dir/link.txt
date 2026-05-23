@@ -1,0 +1,1 @@
+/usr/bin/gcc -g CMakeFiles/trabalho_ipe.dir/src/main.c.o -o trabalho_ipe  -lallegro_main -lallegro_image -lallegro_ttf -lallegro_font -lallegro_acodec -lallegro_audio -lallegro_primitives -lallegro 

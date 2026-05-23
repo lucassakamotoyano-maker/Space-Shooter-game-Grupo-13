@@ -1,0 +1,3 @@
+/home/lucassak930/algoritmos/trabalho_ipe/build/CMakeFiles/trabalho_ipe.dir
+/home/lucassak930/algoritmos/trabalho_ipe/build/CMakeFiles/edit_cache.dir
+/home/lucassak930/algoritmos/trabalho_ipe/build/CMakeFiles/rebuild_cache.dir
