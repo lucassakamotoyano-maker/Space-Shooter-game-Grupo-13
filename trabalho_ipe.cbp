@@ -42,6 +42,34 @@
 			<Option compilerVar="CC" />
 			<Option virtualFolder="src/" />
 		</Unit>
+		<Unit filename="src/player.c">
+			<Option compilerVar="CC" />
+			<Option virtualFolder="src/" />
+		</Unit>
+		<Unit filename="src/player.h">
+			<Option virtualFolder="src/" />
+		</Unit>
+		<Unit filename="src/enemy.c">
+			<Option compilerVar="CC" />
+			<Option virtualFolder="src/" />
+		</Unit>
+		<Unit filename="src/enemy.h">
+			<Option virtualFolder="src/" />
+		</Unit>
+		<Unit filename="src/projectile.c">
+			<Option compilerVar="CC" />
+			<Option virtualFolder="src/" />
+		</Unit>
+		<Unit filename="src/projectile.h">
+			<Option virtualFolder="src/" />
+		</Unit>
+		<Unit filename="src/collision.c">
+			<Option compilerVar="CC" />
+			<Option virtualFolder="src/" />
+		</Unit>
+		<Unit filename="src/collision.h">
+			<Option virtualFolder="src/" />
+		</Unit>
 		<Extensions>
 			<lib_finder disable_auto="1" />
 		</Extensions>

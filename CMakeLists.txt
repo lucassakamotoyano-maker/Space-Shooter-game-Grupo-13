@@ -45,7 +45,13 @@ endif()
 
 # --- ALVO DO PROJETO ---
 
-add_executable(trabalho_ipe src/main.c)
+add_executable(trabalho_ipe
+    src/main.c
+    src/player.c
+    src/enemy.c
+    src/projectile.c
+    src/collision.c
+)
 
 target_include_directories(trabalho_ipe PRIVATE ${ALLEGRO_INCLUDE_DIR})
 

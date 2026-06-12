@@ -1,212 +1,130 @@
-/*
-Este programa utiliza a biblioteca Allegro 5 para criar uma interface gráfica interativa.
-Ele introduz conceitos fundamentais de desenvolvimento de jogos:
-1. Agrupamento de dados de entidades usando Structs.
-2. Controle de movimento contínuo usando um vetor de estados de teclas.
-3. Atualização física atrelada ao temporizador (Frame Rate Independency).
-*/
-
 #include <allegro5/allegro.h>
 #include <allegro5/allegro_font.h>
-#include <allegro5/allegro_ttf.h>
 #include <allegro5/allegro_primitives.h>
-#include <allegro5/allegro_audio.h>
-#include <allegro5/allegro_acodec.h>
-#include <allegro5/allegro_image.h>
-#include <allegro5/mouse.h>
-#include <allegro5/keyboard.h>
-#include <stdio.h>
 #include <stdbool.h>
+#include <stdio.h>
+#include <stdlib.h>
+#include <time.h>
 
-// Constantes de configuração da janela e do sprite
-#define WIDTH 640
-#define HEIGHT 480
-#define SPRITE_SIZE 32
-#define SPRITE_COLS 5
-#define SPRITE_ROWS 8
+#include "collision.h"
+#include "enemy.h"
+#include "player.h"
+#include "projectile.h"
 
-// Enumeração para facilitar a leitura do vetor de teclas
-enum DIRECOES { CIMA, BAIXO, ESQUERDA, DIREITA };
+#define SCREEN_WIDTH 640
+#define SCREEN_HEIGHT 480
+#define FPS 60.0
 
-// Estrutura que agrupa todos os dados do nosso personagem
-typedef struct {
-    float x;              // Posição no eixo X
-    float y;              // Posição no eixo Y
-    float velocidade;     // Velocidade de deslocamento (pixels por frame)
-    int frame;            // Coluna atual do sprite (animação)
-    int movement;         // Linha atual do sprite (direção que está olhando)
-    double timer;         // Acumulador de tempo para a animação
-    double delay;         // Tempo necessário para trocar de frame
-} Personagem;
+static void must_init(bool success, const char *description)
+{
+    if (success) {
+        return;
+    }
 
-int main() {
-    // 1. Inicialização dos módulos do Allegro
-    al_init();
-    al_init_font_addon();
-    al_init_ttf_addon();
-    al_init_primitives_addon();
-    al_init_image_addon();
-    al_install_mouse();
-    al_install_keyboard();
-    al_install_audio();
-    al_init_acodec_addon();
+    fprintf(stderr, "Falha ao inicializar %s.\n", description);
+    exit(EXIT_FAILURE);
+}
 
-    ALLEGRO_DISPLAY *display = al_create_display(WIDTH, HEIGHT);
+int main(void)
+{
+    must_init(al_init(), "Allegro");
+    must_init(al_install_keyboard(), "teclado");
+    must_init(al_init_primitives_addon(), "primitivas");
+
+    ALLEGRO_DISPLAY *display = al_create_display(SCREEN_WIDTH, SCREEN_HEIGHT);
     ALLEGRO_EVENT_QUEUE *queue = al_create_event_queue();
-    ALLEGRO_TIMER *timer = al_create_timer(1.0 / 60.0); // 60 FPS
+    ALLEGRO_TIMER *timer = al_create_timer(1.0 / FPS);
+    ALLEGRO_FONT *font = al_create_builtin_font();
 
+    must_init(display != NULL, "display");
+    must_init(queue != NULL, "fila de eventos");
+    must_init(timer != NULL, "timer");
+    must_init(font != NULL, "fonte");
+
+    al_set_window_title(display, "Space Shooter - Protótipo");
     al_register_event_source(queue, al_get_display_event_source(display));
-    al_register_event_source(queue, al_get_timer_event_source(timer));
-    al_register_event_source(queue, al_get_mouse_event_source());
     al_register_event_source(queue, al_get_keyboard_event_source());
+    al_register_event_source(queue, al_get_timer_event_source(timer));
 
-    // 2. Carregamento de Recursos (Atenção ao caminho relativo ../../ configurado)
-    ALLEGRO_FONT *font = al_load_ttf_font("../../fontes/arial.ttf", 20, 0);
-    if (!font) { printf("Erro ao carregar fonte.\n"); return -1; }
-
-    al_reserve_samples(1);
-    ALLEGRO_SAMPLE *sample = al_load_sample("../../sons/sound.wav");
-    if (!sample) { printf("Erro ao carregar som.\n"); return -1; }
-    
-    ALLEGRO_SAMPLE_INSTANCE *sample_instance = al_create_sample_instance(sample);
-    al_attach_sample_instance_to_mixer(sample_instance, al_get_default_mixer());
-
-    ALLEGRO_BITMAP *sprite_sheet = al_load_bitmap("../../sprites/sprite.png");
-    if (!sprite_sheet) { printf("Erro ao carregar sprite.\n"); return -1; }
-    al_convert_mask_to_alpha(sprite_sheet, al_map_rgb(255, 0, 255));
-
-    // 3. Inicialização de Variáveis de Controle
+    bool keys[ALLEGRO_KEY_MAX] = {false};
     bool running = true;
     bool redraw = true;
-    bool hover = false;
-    bool playing = false;
-    int mouse_x = 0, mouse_y = 0;
-    ALLEGRO_EVENT ev;
+    int score = 0;
+    ALLEGRO_EVENT event;
 
-    // Vetor de booleanos para rastrear quais teclas estão pressionadas agora
-    bool teclas[4] = {false, false, false, false};
+    Player player;
+    Projectile projectiles[MAX_PROJECTILES];
+    EnemySystem enemies;
 
-    // Instanciando e configurando nosso personagem
-    Personagem p1;
-    p1.x = (WIDTH - SPRITE_SIZE) / 2.0;
-    p1.y = HEIGHT - SPRITE_SIZE - 80.0;
-    p1.velocidade = 3.0;  // Anda 3 pixels a cada quadro (180 pixels por segundo)
-    p1.frame = 0;
-    p1.movement = 3; // Começa olhando para baixo (na sua imagem, é a linha 3)
-    p1.timer = 0.0;
-    p1.delay = 0.15;      // 150ms entre cada frame de animação
+    srand((unsigned int)time(NULL));
+    player_init(&player, SCREEN_WIDTH, SCREEN_HEIGHT);
+    projectiles_init(projectiles);
+    enemies_init(&enemies);
 
     al_start_timer(timer);
 
-    // 4. Loop Principal
+    /*
+     * Following Allegro Vivace, game state changes only on timer events.
+     * Rendering is separate and happens only after pending events are handled.
+     */
     while (running) {
-        al_wait_for_event(queue, &ev);
+        al_wait_for_event(queue, &event);
 
-        switch (ev.type) {
+        switch (event.type) {
             case ALLEGRO_EVENT_DISPLAY_CLOSE:
                 running = false;
                 break;
 
-            case ALLEGRO_EVENT_MOUSE_AXES:
-            case ALLEGRO_EVENT_MOUSE_ENTER_DISPLAY:
-                mouse_x = ev.mouse.x;
-                mouse_y = ev.mouse.y;
-                hover = (mouse_x >= 220 && mouse_x <= 420 && mouse_y >= 190 && mouse_y <= 250);
-                break;
-
-            case ALLEGRO_EVENT_MOUSE_BUTTON_DOWN:
-                if (hover) {
-                    if (!playing) {
-                        al_set_sample_instance_playmode(sample_instance, ALLEGRO_PLAYMODE_LOOP);
-                        al_play_sample_instance(sample_instance);
-                        playing = true;
-                    } else {
-                        al_stop_sample_instance(sample_instance);
-                        playing = false;
-                    }
-                }
-                break;
-
-            // QUANDO A TECLA É PRESSIONADA: Apenas marcamos como verdadeira
             case ALLEGRO_EVENT_KEY_DOWN:
-                if (ev.keyboard.keycode == ALLEGRO_KEY_ESCAPE) running = false;
-                else if (ev.keyboard.keycode == ALLEGRO_KEY_UP) teclas[CIMA] = true;
-                else if (ev.keyboard.keycode == ALLEGRO_KEY_DOWN) teclas[BAIXO] = true;
-                else if (ev.keyboard.keycode == ALLEGRO_KEY_LEFT) teclas[ESQUERDA] = true;
-                else if (ev.keyboard.keycode == ALLEGRO_KEY_RIGHT) teclas[DIREITA] = true;
+                keys[event.keyboard.keycode] = true;
+                if (event.keyboard.keycode == ALLEGRO_KEY_ESCAPE) {
+                    running = false;
+                }
                 break;
 
-            // QUANDO A TECLA É SOLTA: Marcamos como falsa
             case ALLEGRO_EVENT_KEY_UP:
-                if (ev.keyboard.keycode == ALLEGRO_KEY_UP) teclas[CIMA] = false;
-                else if (ev.keyboard.keycode == ALLEGRO_KEY_DOWN) teclas[BAIXO] = false;
-                else if (ev.keyboard.keycode == ALLEGRO_KEY_LEFT) teclas[ESQUERDA] = false;
-                else if (ev.keyboard.keycode == ALLEGRO_KEY_RIGHT) teclas[DIREITA] = false;
+                keys[event.keyboard.keycode] = false;
                 break;
 
-            // O TIMER CONTROLA A FÍSICA E A ANIMAÇÃO (Roda 60 vezes por segundo)
             case ALLEGRO_EVENT_TIMER:
-                // Atualiza a posição e mapeia para a linha correta do seu sprite.png
-                if (teclas[CIMA]) { p1.y -= p1.velocidade; p1.movement = 2; }       // Linha 2 = Cima
-                if (teclas[BAIXO]) { p1.y += p1.velocidade; p1.movement = 3; }      // Linha 3 = Baixo
-                if (teclas[ESQUERDA]) { p1.x -= p1.velocidade; p1.movement = 0; }   // Linha 0 = Esquerda
-                if (teclas[DIREITA]) { p1.x += p1.velocidade; p1.movement = 1; }    // Linha 1 = Direita
+                player_update(&player, keys, SCREEN_WIDTH, SCREEN_HEIGHT);
 
-                // Limita o personagem para não sair da tela
-                if (p1.x < 0) p1.x = 0;
-                if (p1.x > WIDTH - SPRITE_SIZE) p1.x = WIDTH - SPRITE_SIZE;
-                if (p1.y < 0) p1.y = 0;
-                if (p1.y > HEIGHT - SPRITE_SIZE) p1.y = HEIGHT - SPRITE_SIZE;
-
-                // Lógica de Animação: Só avança os frames se o personagem estiver se movendo
-                if (teclas[CIMA] || teclas[BAIXO] || teclas[ESQUERDA] || teclas[DIREITA]) {
-                    p1.timer += 1.0 / 60.0;
-                    if (p1.timer >= p1.delay) {
-                        p1.frame = (p1.frame + 1) % SPRITE_COLS;
-                        p1.timer = 0.0;
+                if (keys[ALLEGRO_KEY_SPACE] && player_can_shoot(&player)) {
+                    if (projectile_spawn(projectiles, player.x + player.width / 2.0f,
+                                         player.y)) {
+                        player_mark_shot(&player);
                     }
-                } else {
-                    p1.frame = 0; // Retorna à pose de repouso se estiver parado
                 }
 
-                redraw = true; // Informa que a lógica terminou e podemos desenhar
+                projectiles_update(projectiles);
+                enemies_update(&enemies, SCREEN_WIDTH, SCREEN_HEIGHT);
+                score += collision_process(projectiles, enemies.items) * 100;
+                redraw = true;
                 break;
         }
 
-        // 5. Redesenho da Tela
         if (redraw && al_is_event_queue_empty(queue)) {
             redraw = false;
-            al_clear_to_color(al_map_rgb(30, 30, 30));
+            al_clear_to_color(al_map_rgb(5, 8, 20));
 
-            al_draw_text(font, al_map_rgb(255,255,255), WIDTH/2, 20, ALLEGRO_ALIGN_CENTER,
-                         "Clique no botão para tocar/parar o som");
+            player_draw(&player);
+            projectiles_draw(projectiles);
+            enemies_draw(&enemies);
 
-            al_draw_textf(font, al_map_rgb(255,255,0), 10, HEIGHT - 30, 0,
-                          "Mouse: (%d,%d) | Coord: (%.0f,%.0f)", mouse_x, mouse_y, p1.x, p1.y);
-
-            // Botão interativo
-            ALLEGRO_COLOR cor_botao = hover ? al_map_rgb(0,180,255) : al_map_rgb(0,120,255);
-            al_draw_filled_rounded_rectangle(220,190,420,250,10,10,cor_botao);
-            al_draw_text(font, al_map_rgb(255,255,255), 320, 205, ALLEGRO_ALIGN_CENTER, "Tocar Som");
-
-            // Desenha o personagem na posição (p1.x, p1.y) calculada pela física
-            int sprite_x = p1.frame * SPRITE_SIZE;
-            int sprite_y = p1.movement * SPRITE_SIZE;
-            al_draw_bitmap_region(sprite_sheet, sprite_x, sprite_y, SPRITE_SIZE, SPRITE_SIZE,
-                                  p1.x, p1.y, 0);
+            al_draw_textf(font, al_map_rgb(255, 255, 255), 12, 12, 0,
+                          "Score: %d", score);
+            al_draw_text(font, al_map_rgb(170, 180, 210), SCREEN_WIDTH - 12, 12,
+                         ALLEGRO_ALIGN_RIGHT, "WASD/Setas: mover | Espaço: atirar");
 
             al_flip_display();
         }
     }
 
-    // 6. Limpeza de Memória
-    al_destroy_sample_instance(sample_instance);
-    al_destroy_sample(sample);
-    al_destroy_bitmap(sprite_sheet);
     al_destroy_font(font);
     al_destroy_timer(timer);
     al_destroy_event_queue(queue);
     al_destroy_display(display);
+    al_shutdown_primitives_addon();
 
     return 0;
 }
