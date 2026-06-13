@@ -1,4 +1,11 @@
 build/
+bin/
+obj/
 *.o
 *.d
+*.exe
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
 *:Zone.Identifier
