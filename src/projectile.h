@@ -3,21 +3,29 @@
 
 #include <stdbool.h>
 
-/* Pool fixo simples, seguindo o padrao de entidades do Allegro Vivace. */
-#define MAX_PROJECTILES 64
+#define MAX_PROJECTILES 96
+
+typedef enum {
+    PROJECTILE_PLAYER,
+    PROJECTILE_ENEMY
+} ProjectileOwner;
 
 typedef struct {
     float x;
     float y;
     float width;
     float height;
-    float speed;
+    float velocity_x;
+    float velocity_y;
+    ProjectileOwner owner;
     bool active;
 } Projectile;
 
 void projectiles_init(Projectile projectiles[]);
-bool projectile_spawn(Projectile projectiles[], float center_x, float y);
-void projectiles_update(Projectile projectiles[]);
+bool projectile_spawn_player(Projectile projectiles[], float center_x, float y);
+bool projectile_spawn_enemy(Projectile projectiles[], float center_x, float y,
+                            float velocity_x, float velocity_y);
+void projectiles_update(Projectile projectiles[], int screen_width, int screen_height);
 void projectiles_draw(const Projectile projectiles[]);
 
 #endif

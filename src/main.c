@@ -1,4 +1,6 @@
 #include <allegro5/allegro.h>
+#include <allegro5/allegro_acodec.h>
+#include <allegro5/allegro_audio.h>
 #include <allegro5/allegro_font.h>
 #include <allegro5/allegro_primitives.h>
 #include <stdbool.h>
@@ -18,11 +20,36 @@ static void must_init(bool success, const char *description)
     exit(EXIT_FAILURE);
 }
 
+static ALLEGRO_SAMPLE *load_optional_background_sound(void)
+{
+    ALLEGRO_SAMPLE *sample = al_load_sample("sons/sound.wav");
+
+    if (sample == NULL) {
+        sample = al_load_sample("../../sons/sound.wav");
+    }
+
+    return sample;
+}
+
 int main(void)
 {
+    ALLEGRO_SAMPLE *background_sound = NULL;
+
     must_init(al_init(), "Allegro");
     must_init(al_install_keyboard(), "teclado");
     must_init(al_init_primitives_addon(), "primitivas");
+
+    /*
+     * O audio e opcional: se o dispositivo ou arquivo falhar, o jogo continua.
+     * Isso evita que um problema de som impeça a avaliacao do gameplay.
+     */
+    if (al_install_audio() && al_init_acodec_addon() && al_reserve_samples(1)) {
+        background_sound = load_optional_background_sound();
+        if (background_sound != NULL) {
+            al_play_sample(background_sound, 0.25f, 0.0f, 1.0f,
+                           ALLEGRO_PLAYMODE_LOOP, NULL);
+        }
+    }
 
     ALLEGRO_DISPLAY *display = al_create_display(SCREEN_WIDTH, SCREEN_HEIGHT);
     ALLEGRO_EVENT_QUEUE *queue = al_create_event_queue();
@@ -34,7 +61,7 @@ int main(void)
     must_init(timer != NULL, "temporizador");
     must_init(font != NULL, "fonte");
 
-    al_set_window_title(display, "Space Shooter - MVP");
+    al_set_window_title(display, "Space Shooter - Grupo 13");
     al_register_event_source(queue, al_get_display_event_source(display));
     al_register_event_source(queue, al_get_keyboard_event_source());
     al_register_event_source(queue, al_get_timer_event_source(timer));
@@ -50,8 +77,8 @@ int main(void)
     al_start_timer(timer);
 
     /*
-     * O loop segue o padrão do Allegro Vivace: eventos controlam a entrada,
-     * o temporizador avança a lógica e o desenho acontece separadamente.
+     * Padrao Allegro Vivace: eventos controlam entrada, o timer atualiza toda
+     * a logica e o desenho ocorre somente quando a fila de eventos esvazia.
      */
     while (running) {
         al_wait_for_event(queue, &event);
@@ -65,8 +92,8 @@ int main(void)
                 keys[event.keyboard.keycode] = true;
                 if (event.keyboard.keycode == ALLEGRO_KEY_ESCAPE) {
                     running = false;
-                } else if (event.keyboard.keycode == ALLEGRO_KEY_ENTER) {
-                    game_start(&game);
+                } else {
+                    game_handle_key_down(&game, event.keyboard.keycode);
                 }
                 break;
 
@@ -87,6 +114,10 @@ int main(void)
         }
     }
 
+    if (background_sound != NULL) {
+        al_stop_samples();
+        al_destroy_sample(background_sound);
+    }
     al_destroy_font(font);
     al_destroy_timer(timer);
     al_destroy_event_queue(queue);

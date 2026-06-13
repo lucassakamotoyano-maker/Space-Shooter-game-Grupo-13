@@ -52,6 +52,8 @@ add_executable(trabalho_ipe
     src/enemy.c
     src/projectile.c
     src/collision.c
+    src/level.c
+    src/save.c
 )
 
 target_include_directories(trabalho_ipe PRIVATE ${ALLEGRO_INCLUDE_DIR})

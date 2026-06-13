@@ -3,6 +3,9 @@
 
 #include <stdbool.h>
 
+#include "level.h"
+#include "projectile.h"
+
 #define MAX_ENEMIES 32
 
 typedef struct {
@@ -11,17 +14,33 @@ typedef struct {
     float width;
     float height;
     float speed;
+    int shot_timer;
     bool active;
 } Enemy;
 
-/* O vetor fixo reutiliza posicoes inativas e evita alocacoes durante o jogo. */
+typedef struct {
+    float x;
+    float y;
+    float width;
+    float height;
+    float velocity_x;
+    int health;
+    int max_health;
+    int shot_timer;
+    bool active;
+} Boss;
+
 typedef struct {
     Enemy items[MAX_ENEMIES];
-    int spawn_timer;
+    Boss boss;
+    int wave_timer;
+    int wave_number;
 } EnemySystem;
 
 void enemies_init(EnemySystem *system);
-void enemies_update(EnemySystem *system, int screen_width, int screen_height);
+void enemies_update(EnemySystem *system, const LevelConfig *level,
+                    Projectile projectiles[], int screen_width, int screen_height);
+void boss_spawn(EnemySystem *system, const LevelConfig *level, int screen_width);
 void enemies_draw(const EnemySystem *system);
 
 #endif

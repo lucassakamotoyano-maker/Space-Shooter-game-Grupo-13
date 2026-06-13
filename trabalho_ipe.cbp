@@ -77,6 +77,20 @@
 		<Unit filename="src/collision.h">
 			<Option virtualFolder="src/" />
 		</Unit>
+		<Unit filename="src/level.c">
+			<Option compilerVar="CC" />
+			<Option virtualFolder="src/" />
+		</Unit>
+		<Unit filename="src/level.h">
+			<Option virtualFolder="src/" />
+		</Unit>
+		<Unit filename="src/save.c">
+			<Option compilerVar="CC" />
+			<Option virtualFolder="src/" />
+		</Unit>
+		<Unit filename="src/save.h">
+			<Option virtualFolder="src/" />
+		</Unit>
 		<Extensions>
 			<lib_finder disable_auto="1" />
 		</Extensions>
