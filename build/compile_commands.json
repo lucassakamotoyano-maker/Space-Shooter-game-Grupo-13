@@ -1,8 +1,0 @@
-[
-{
-  "directory": "/home/lucassak930/algoritmos/trabalho_ipe/build",
-  "command": "/usr/bin/gcc   -g -std=gnu11 -o CMakeFiles/trabalho_ipe.dir/src/main.c.o -c /home/lucassak930/algoritmos/trabalho_ipe/src/main.c",
-  "file": "/home/lucassak930/algoritmos/trabalho_ipe/src/main.c",
-  "output": "CMakeFiles/trabalho_ipe.dir/src/main.c.o"
-}
-]
