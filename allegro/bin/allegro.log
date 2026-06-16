@@ -3,368 +3,872 @@ system   D            wsystem.c:891  _al_win_safe_load_library        [   0.0000
 system   D            wsystem.c:797  load_library_at_path             [   0.00000] Calling LoadLibrary C:\WINDOWS\system32\shcore.dll
 system   I            wsystem.c:800  load_library_at_path             [   0.00000] Loaded C:\WINDOWS\system32\shcore.dll
 system   I             system.c:272  al_install_system                [   0.00000] Allegro version: 5.2.10
-audio-dsound I           dsound.cpp:275  _dsound_open                     [   0.03327] Starting DirectSound...
-audio-dsound D           dsound.cpp:288  _dsound_open                     [   0.17583] DirectSoundCreate8 succeeded
-audio-dsound I           dsound.cpp:77   get_window                       [   0.17846] Using desktop window: 000000000001000c
-audio    I              audio.c:391  do_install_audio                 [   0.17995] Using DirectSound driver
-system   D            wsystem.c:891  _al_win_safe_load_library        [   0.18627] PathFindOnPath found: C:\WINDOWS\system32\d3d9.dll
-system   D            wsystem.c:797  load_library_at_path             [   0.18767] Calling LoadLibrary C:\WINDOWS\system32\d3d9.dll
-system   I            wsystem.c:800  load_library_at_path             [   0.20295] Loaded C:\WINDOWS\system32\d3d9.dll
-d3d      I         d3d_disp.cpp:679  d3d_init_display                 [   0.26508] Render-to-texture: 1
-d3d      I         d3d_disp.cpp:1780 d3d_create_display_locked        [   0.27005] faux_fullscreen=0
-d3d      D         d3d_disp.cpp:1781 d3d_create_display_locked        [   0.27142] al_display=0000029f96779400
-d3d      D         d3d_disp.cpp:1782 d3d_create_display_locked        [   0.27258] al_display->vt=0000029f97f37de0
-d3d      I d3d_display_formats.cpp:144  _al_d3d_generate_display_format_list [   0.27852] found 64 format combinations
-display  D   display_settings.c:214  debug_display_settings           [   0.27985] color: 32 (rgba 8880), depth: 0, stencil: 0, acc: 0000, samples: 0/0
-display  D   display_settings.c:529  _al_score_display_settings       [   0.28100] Score is : 897
-display  D   display_settings.c:214  debug_display_settings           [   0.28217] color: 32 (rgba 8880), depth: 0, stencil: 0, acc: 0000, samples: 0/0
-display  D   display_settings.c:529  _al_score_display_settings       [   0.28326] Score is : 897
-display  D   display_settings.c:214  debug_display_settings           [   0.28466] color: 32 (rgba 8880), depth: 24, stencil: 8, acc: 0000, samples: 0/0
-display  D   display_settings.c:529  _al_score_display_settings       [   0.28600] Score is : 897
-display  D   display_settings.c:214  debug_display_settings           [   0.28730] color: 32 (rgba 8880), depth: 24, stencil: 8, acc: 0000, samples: 0/0
-display  D   display_settings.c:529  _al_score_display_settings       [   0.28834] Score is : 897
-display  D   display_settings.c:214  debug_display_settings           [   0.28959] color: 32 (rgba 8880), depth: 24, stencil: 0, acc: 0000, samples: 0/0
-display  D   display_settings.c:529  _al_score_display_settings       [   0.29092] Score is : 897
-display  D   display_settings.c:214  debug_display_settings           [   0.29220] color: 32 (rgba 8880), depth: 24, stencil: 0, acc: 0000, samples: 0/0
-display  D   display_settings.c:529  _al_score_display_settings       [   0.29330] Score is : 897
-display  D   display_settings.c:214  debug_display_settings           [   0.29444] color: 32 (rgba 8880), depth: 16, stencil: 0, acc: 0000, samples: 0/0
-display  D   display_settings.c:529  _al_score_display_settings       [   0.29567] Score is : 897
-display  D   display_settings.c:214  debug_display_settings           [   0.29689] color: 32 (rgba 8880), depth: 16, stencil: 0, acc: 0000, samples: 0/0
-display  D   display_settings.c:529  _al_score_display_settings       [   0.29794] Score is : 897
-display  D   display_settings.c:214  debug_display_settings           [   0.29909] color: 16 (rgba 5650), depth: 0, stencil: 0, acc: 0000, samples: 0/0
-display  D   display_settings.c:529  _al_score_display_settings       [   0.30023] Score is : 897
-display  D   display_settings.c:214  debug_display_settings           [   0.30158] color: 16 (rgba 5650), depth: 0, stencil: 0, acc: 0000, samples: 0/0
-display  D   display_settings.c:529  _al_score_display_settings       [   0.30273] Score is : 897
-display  D   display_settings.c:214  debug_display_settings           [   0.30403] color: 16 (rgba 5650), depth: 24, stencil: 8, acc: 0000, samples: 0/0
-display  D   display_settings.c:529  _al_score_display_settings       [   0.30531] Score is : 897
-display  D   display_settings.c:214  debug_display_settings           [   0.30631] color: 16 (rgba 5650), depth: 24, stencil: 8, acc: 0000, samples: 0/0
-display  D   display_settings.c:529  _al_score_display_settings       [   0.30759] Score is : 897
-display  D   display_settings.c:214  debug_display_settings           [   0.30869] color: 16 (rgba 5650), depth: 24, stencil: 0, acc: 0000, samples: 0/0
-display  D   display_settings.c:529  _al_score_display_settings       [   0.30983] Score is : 897
-display  D   display_settings.c:214  debug_display_settings           [   0.31094] color: 16 (rgba 5650), depth: 24, stencil: 0, acc: 0000, samples: 0/0
-display  D   display_settings.c:529  _al_score_display_settings       [   0.31223] Score is : 897
-display  D   display_settings.c:214  debug_display_settings           [   0.31343] color: 16 (rgba 5650), depth: 16, stencil: 0, acc: 0000, samples: 0/0
-display  D   display_settings.c:529  _al_score_display_settings       [   0.31459] Score is : 897
-display  D   display_settings.c:214  debug_display_settings           [   0.31574] color: 16 (rgba 5650), depth: 16, stencil: 0, acc: 0000, samples: 0/0
-display  D   display_settings.c:529  _al_score_display_settings       [   0.31688] Score is : 897
-display  D   display_settings.c:214  debug_display_settings           [   0.31826] color: 32 (rgba 8880), depth: 0, stencil: 0, acc: 0000, samples: 0/0
-display  D   display_settings.c:400  _al_score_display_settings       [   0.31961] Single Buffer requirement not met.
-display  D   display_settings.c:214  debug_display_settings           [   0.32085] color: 32 (rgba 8880), depth: 0, stencil: 0, acc: 0000, samples: 0/0
-display  D   display_settings.c:400  _al_score_display_settings       [   0.32201] Single Buffer requirement not met.
-display  D   display_settings.c:214  debug_display_settings           [   0.32319] color: 32 (rgba 8880), depth: 24, stencil: 8, acc: 0000, samples: 0/0
-display  D   display_settings.c:400  _al_score_display_settings       [   0.32435] Single Buffer requirement not met.
-display  D   display_settings.c:214  debug_display_settings           [   0.32549] color: 32 (rgba 8880), depth: 24, stencil: 8, acc: 0000, samples: 0/0
-display  D   display_settings.c:400  _al_score_display_settings       [   0.32670] Single Buffer requirement not met.
-display  D   display_settings.c:214  debug_display_settings           [   0.32793] color: 32 (rgba 8880), depth: 24, stencil: 0, acc: 0000, samples: 0/0
-display  D   display_settings.c:400  _al_score_display_settings       [   0.32926] Single Buffer requirement not met.
-display  D   display_settings.c:214  debug_display_settings           [   0.33049] color: 32 (rgba 8880), depth: 24, stencil: 0, acc: 0000, samples: 0/0
-display  D   display_settings.c:400  _al_score_display_settings       [   0.33178] Single Buffer requirement not met.
-display  D   display_settings.c:214  debug_display_settings           [   0.33310] color: 32 (rgba 8880), depth: 16, stencil: 0, acc: 0000, samples: 0/0
-display  D   display_settings.c:400  _al_score_display_settings       [   0.33420] Single Buffer requirement not met.
-display  D   display_settings.c:214  debug_display_settings           [   0.33544] color: 32 (rgba 8880), depth: 16, stencil: 0, acc: 0000, samples: 0/0
-display  D   display_settings.c:400  _al_score_display_settings       [   0.33677] Single Buffer requirement not met.
-display  D   display_settings.c:214  debug_display_settings           [   0.33814] color: 16 (rgba 5650), depth: 0, stencil: 0, acc: 0000, samples: 0/0
-display  D   display_settings.c:400  _al_score_display_settings       [   0.33939] Single Buffer requirement not met.
-display  D   display_settings.c:214  debug_display_settings           [   0.34052] color: 16 (rgba 5650), depth: 0, stencil: 0, acc: 0000, samples: 0/0
-display  D   display_settings.c:400  _al_score_display_settings       [   0.34169] Single Buffer requirement not met.
-display  D   display_settings.c:214  debug_display_settings           [   0.34300] color: 16 (rgba 5650), depth: 24, stencil: 8, acc: 0000, samples: 0/0
-display  D   display_settings.c:400  _al_score_display_settings       [   0.34424] Single Buffer requirement not met.
-display  D   display_settings.c:214  debug_display_settings           [   0.34554] color: 16 (rgba 5650), depth: 24, stencil: 8, acc: 0000, samples: 0/0
-display  D   display_settings.c:400  _al_score_display_settings       [   0.34715] Single Buffer requirement not met.
-display  D   display_settings.c:214  debug_display_settings           [   0.34835] color: 16 (rgba 5650), depth: 24, stencil: 0, acc: 0000, samples: 0/0
-display  D   display_settings.c:400  _al_score_display_settings       [   0.34953] Single Buffer requirement not met.
-display  D   display_settings.c:214  debug_display_settings           [   0.35074] color: 16 (rgba 5650), depth: 24, stencil: 0, acc: 0000, samples: 0/0
-display  D   display_settings.c:400  _al_score_display_settings       [   0.35215] Single Buffer requirement not met.
-display  D   display_settings.c:214  debug_display_settings           [   0.35350] color: 16 (rgba 5650), depth: 16, stencil: 0, acc: 0000, samples: 0/0
-display  D   display_settings.c:400  _al_score_display_settings       [   0.35474] Single Buffer requirement not met.
-display  D   display_settings.c:214  debug_display_settings           [   0.35611] color: 16 (rgba 5650), depth: 16, stencil: 0, acc: 0000, samples: 0/0
-display  D   display_settings.c:400  _al_score_display_settings       [   0.35738] Single Buffer requirement not met.
-display  D   display_settings.c:214  debug_display_settings           [   0.35854] color: 32 (rgba 8880), depth: 0, stencil: 0, acc: 0000, samples: 0/0
-display  D   display_settings.c:529  _al_score_display_settings       [   0.35979] Score is : 769
-display  D   display_settings.c:214  debug_display_settings           [   0.36098] color: 32 (rgba 8880), depth: 0, stencil: 0, acc: 0000, samples: 0/0
-display  D   display_settings.c:529  _al_score_display_settings       [   0.36226] Score is : 769
-display  D   display_settings.c:214  debug_display_settings           [   0.36362] color: 32 (rgba 8880), depth: 24, stencil: 8, acc: 0000, samples: 0/0
-display  D   display_settings.c:529  _al_score_display_settings       [   0.36487] Score is : 769
-display  D   display_settings.c:214  debug_display_settings           [   0.36599] color: 32 (rgba 8880), depth: 24, stencil: 8, acc: 0000, samples: 0/0
-display  D   display_settings.c:529  _al_score_display_settings       [   0.36717] Score is : 769
-display  D   display_settings.c:214  debug_display_settings           [   0.36844] color: 32 (rgba 8880), depth: 24, stencil: 0, acc: 0000, samples: 0/0
-display  D   display_settings.c:529  _al_score_display_settings       [   0.36967] Score is : 769
-display  D   display_settings.c:214  debug_display_settings           [   0.37094] color: 32 (rgba 8880), depth: 24, stencil: 0, acc: 0000, samples: 0/0
-display  D   display_settings.c:529  _al_score_display_settings       [   0.37239] Score is : 769
-display  D   display_settings.c:214  debug_display_settings           [   0.37345] color: 32 (rgba 8880), depth: 16, stencil: 0, acc: 0000, samples: 0/0
-display  D   display_settings.c:529  _al_score_display_settings       [   0.37465] Score is : 769
-display  D   display_settings.c:214  debug_display_settings           [   0.37593] color: 32 (rgba 8880), depth: 16, stencil: 0, acc: 0000, samples: 0/0
-display  D   display_settings.c:529  _al_score_display_settings       [   0.37731] Score is : 769
-display  D   display_settings.c:214  debug_display_settings           [   0.37860] color: 16 (rgba 5650), depth: 0, stencil: 0, acc: 0000, samples: 0/0
-display  D   display_settings.c:529  _al_score_display_settings       [   0.37987] Score is : 769
-display  D   display_settings.c:214  debug_display_settings           [   0.38111] color: 16 (rgba 5650), depth: 0, stencil: 0, acc: 0000, samples: 0/0
-display  D   display_settings.c:529  _al_score_display_settings       [   0.38242] Score is : 769
-display  D   display_settings.c:214  debug_display_settings           [   0.38365] color: 16 (rgba 5650), depth: 24, stencil: 8, acc: 0000, samples: 0/0
-display  D   display_settings.c:529  _al_score_display_settings       [   0.38490] Score is : 769
-display  D   display_settings.c:214  debug_display_settings           [   0.38599] color: 16 (rgba 5650), depth: 24, stencil: 8, acc: 0000, samples: 0/0
-display  D   display_settings.c:529  _al_score_display_settings       [   0.38726] Score is : 769
-display  D   display_settings.c:214  debug_display_settings           [   0.38854] color: 16 (rgba 5650), depth: 24, stencil: 0, acc: 0000, samples: 0/0
-display  D   display_settings.c:529  _al_score_display_settings       [   0.38982] Score is : 769
-display  D   display_settings.c:214  debug_display_settings           [   0.39112] color: 16 (rgba 5650), depth: 24, stencil: 0, acc: 0000, samples: 0/0
-display  D   display_settings.c:529  _al_score_display_settings       [   0.39250] Score is : 769
-display  D   display_settings.c:214  debug_display_settings           [   0.39373] color: 16 (rgba 5650), depth: 16, stencil: 0, acc: 0000, samples: 0/0
-display  D   display_settings.c:529  _al_score_display_settings       [   0.39488] Score is : 769
-display  D   display_settings.c:214  debug_display_settings           [   0.39602] color: 16 (rgba 5650), depth: 16, stencil: 0, acc: 0000, samples: 0/0
-display  D   display_settings.c:529  _al_score_display_settings       [   0.39710] Score is : 769
-display  D   display_settings.c:214  debug_display_settings           [   0.39839] color: 32 (rgba 8880), depth: 0, stencil: 0, acc: 0000, samples: 0/0
-display  D   display_settings.c:400  _al_score_display_settings       [   0.39960] Single Buffer requirement not met.
-display  D   display_settings.c:214  debug_display_settings           [   0.40092] color: 32 (rgba 8880), depth: 0, stencil: 0, acc: 0000, samples: 0/0
-display  D   display_settings.c:400  _al_score_display_settings       [   0.40215] Single Buffer requirement not met.
-display  D   display_settings.c:214  debug_display_settings           [   0.40345] color: 32 (rgba 8880), depth: 24, stencil: 8, acc: 0000, samples: 0/0
-display  D   display_settings.c:400  _al_score_display_settings       [   0.40476] Single Buffer requirement not met.
-display  D   display_settings.c:214  debug_display_settings           [   0.40600] color: 32 (rgba 8880), depth: 24, stencil: 8, acc: 0000, samples: 0/0
-display  D   display_settings.c:400  _al_score_display_settings       [   0.40733] Single Buffer requirement not met.
-display  D   display_settings.c:214  debug_display_settings           [   0.40856] color: 32 (rgba 8880), depth: 24, stencil: 0, acc: 0000, samples: 0/0
-display  D   display_settings.c:400  _al_score_display_settings       [   0.41001] Single Buffer requirement not met.
-display  D   display_settings.c:214  debug_display_settings           [   0.41142] color: 32 (rgba 8880), depth: 24, stencil: 0, acc: 0000, samples: 0/0
-display  D   display_settings.c:400  _al_score_display_settings       [   0.41267] Single Buffer requirement not met.
-display  D   display_settings.c:214  debug_display_settings           [   0.41373] color: 32 (rgba 8880), depth: 16, stencil: 0, acc: 0000, samples: 0/0
-display  D   display_settings.c:400  _al_score_display_settings       [   0.41491] Single Buffer requirement not met.
-display  D   display_settings.c:214  debug_display_settings           [   0.41609] color: 32 (rgba 8880), depth: 16, stencil: 0, acc: 0000, samples: 0/0
-display  D   display_settings.c:400  _al_score_display_settings       [   0.41735] Single Buffer requirement not met.
-display  D   display_settings.c:214  debug_display_settings           [   0.41846] color: 16 (rgba 5650), depth: 0, stencil: 0, acc: 0000, samples: 0/0
-display  D   display_settings.c:400  _al_score_display_settings       [   0.41972] Single Buffer requirement not met.
-display  D   display_settings.c:214  debug_display_settings           [   0.42107] color: 16 (rgba 5650), depth: 0, stencil: 0, acc: 0000, samples: 0/0
-display  D   display_settings.c:400  _al_score_display_settings       [   0.42225] Single Buffer requirement not met.
-display  D   display_settings.c:214  debug_display_settings           [   0.42366] color: 16 (rgba 5650), depth: 24, stencil: 8, acc: 0000, samples: 0/0
-display  D   display_settings.c:400  _al_score_display_settings       [   0.42487] Single Buffer requirement not met.
-display  D   display_settings.c:214  debug_display_settings           [   0.42613] color: 16 (rgba 5650), depth: 24, stencil: 8, acc: 0000, samples: 0/0
-display  D   display_settings.c:400  _al_score_display_settings       [   0.42734] Single Buffer requirement not met.
-display  D   display_settings.c:214  debug_display_settings           [   0.42858] color: 16 (rgba 5650), depth: 24, stencil: 0, acc: 0000, samples: 0/0
-display  D   display_settings.c:400  _al_score_display_settings       [   0.42983] Single Buffer requirement not met.
-display  D   display_settings.c:214  debug_display_settings           [   0.43093] color: 16 (rgba 5650), depth: 24, stencil: 0, acc: 0000, samples: 0/0
-display  D   display_settings.c:400  _al_score_display_settings       [   0.43205] Single Buffer requirement not met.
-display  D   display_settings.c:214  debug_display_settings           [   0.43328] color: 16 (rgba 5650), depth: 16, stencil: 0, acc: 0000, samples: 0/0
-display  D   display_settings.c:400  _al_score_display_settings       [   0.43443] Single Buffer requirement not met.
-display  D   display_settings.c:214  debug_display_settings           [   0.43591] color: 16 (rgba 5650), depth: 16, stencil: 0, acc: 0000, samples: 0/0
-display  D   display_settings.c:400  _al_score_display_settings       [   0.43711] Single Buffer requirement not met.
-d3d      D         d3d_disp.cpp:1677 d3d_create_display_internals     [   0.43849] Trying format 0.
-d3d      I         d3d_disp.cpp:1353 d3d_display_thread_proc          [   0.44044] Chose a display format: 23
-d3d      I         d3d_disp.cpp:1422 d3d_display_thread_proc          [   0.44181] Normal window.
-d3d      I         d3d_disp.cpp:786  d3d_create_device                [   0.52734] Using no depth stencil buffer
-d3d      D         d3d_disp.cpp:848  d3d_create_device                [   0.57759] BeginScene succeeded in create_device
-d3d      D         d3d_disp.cpp:856  d3d_create_device                [   0.57867] Success
-d3d      D         d3d_disp.cpp:1703 d3d_create_display_internals     [   0.57982] Resumed after wait.
-d3d      I         d3d_disp.cpp:1736 d3d_create_display_internals     [   0.58086] Format 0 succeeded.
-d3d      D         d3d_disp.cpp:1767 d3d_create_display_internals     [   0.58180] Returning d3d_display: 0000029f96779400
-d3d      D         d3d_disp.cpp:1792 d3d_create_display_locked        [   0.58265] al_display=0000029f96779400
-d3d      D         d3d_disp.cpp:1793 d3d_create_display_locked        [   0.58356] al_display->vt=0000029f97f37de0
-system   D            wsystem.c:891  _al_win_safe_load_library        [   0.58757] PathFindOnPath found: C:\WINDOWS\system32\d3dx9_43.dll
-system   D            wsystem.c:797  load_library_at_path             [   0.58866] Calling LoadLibrary C:\WINDOWS\system32\d3dx9_43.dll
-system   I            wsystem.c:800  load_library_at_path             [   0.59721] Loaded C:\WINDOWS\system32\d3dx9_43.dll
-d3dx9    I        d3d_d3dx9.cpp:88   _imp_load_d3dx9_module_version   [   0.59841] Module "d3dx9_43.dll" loaded.
-dtor     D               dtor.c:196  _al_register_destructor          [   0.59962] added dtor for queue 0000029f97f3d8b0, func 00007ff8986dcd4e
-dtor     D               dtor.c:196  _al_register_destructor          [   0.60060] added dtor for timer 0000029f97f3d980, func 00007ff8986f0ffa
-stdio    D         file_stdio.c:107  file_stdio_fopen                 [   0.60163] opening ../../fontes/arial.ttf rb
-font     D                ttf.c:971  al_load_ttf_font_stretch_f       [   0.66137] Font ../../fontes/arial.ttf loaded with pixel size 0 x 20.
-font     D                ttf.c:973  al_load_ttf_font_stretch_f       [   0.66235]     ascent=19.0, descent=-5.0, height=23.0
-dtor     D               dtor.c:196  _al_register_destructor          [   0.66346] added dtor for ttf_font 0000029f97f3c650, func 00007ff898804a10
-audio-dsound D           dsound.cpp:322  _dsound_allocate_voice           [   0.66447] Allocating voice
-audio-dsound D           dsound.cpp:381  _dsound_allocate_voice           [   0.66546] Allocated voice
-dtor     D               dtor.c:196  _al_register_destructor          [   0.66638] added dtor for voice 0000029f97f3d7a0, func 00007ff898815bf2
-dtor     D               dtor.c:196  _al_register_destructor          [   0.66721] added dtor for mixer 0000029f97f3ec00, func 00007ff898810d58
-audio-dsound D           dsound.cpp:477  _dsound_start_voice              [   0.66838] Starting voice
-audio-dsound D           dsound.cpp:505  _dsound_start_voice              [   0.66932] CreateSoundBuffer
-audio-dsound D           dsound.cpp:513  _dsound_start_voice              [   0.67599] CreateSoundBuffer succeeded
-audio-dsound D           dsound.cpp:519  _dsound_start_voice              [   0.67713] Starting _dsound_update thread
-audio-dsound I           dsound.cpp:529  _dsound_start_voice              [   0.67822] Voice started
-dtor     D               dtor.c:196  _al_register_destructor          [   0.67934] added dtor for sample_instance 0000029f97f3ee40, func 00007ff89880997c
-audio    D          kcm_mixer.c:121  _al_rechannel_matrix             [   0.68064] sample matrix:
-audio    D          kcm_mixer.c:127  _al_rechannel_matrix             [   0.68169] 
-audio    D          kcm_mixer.c:127  _al_rechannel_matrix             [   0.68255] 
-stdio    D         file_stdio.c:107  file_stdio_fopen                 [   0.68353] opening ../../sons/sound.wav rb
-stdio    D         file_stdio.c:107  file_stdio_fopen                 [   0.71135] opening ../../sons/sound.wav rb
-wav      E                wav.c:121  wav_open                         [   0.73393] Bad RIFF type.
-dtor     D               dtor.c:196  _al_register_destructor          [   0.73488] added dtor for sample 0000029f97f3c6e0, func 00007ff8988123d8
-dtor     D               dtor.c:196  _al_register_destructor          [   0.74762] added dtor for sample_instance 0000029f97f3ef60, func 00007ff89880997c
-audio    D          kcm_mixer.c:121  _al_rechannel_matrix             [   0.74854] sample matrix:
-audio    D          kcm_mixer.c:127  _al_rechannel_matrix             [   0.74939]  0.707107 0.000000
-audio    D          kcm_mixer.c:127  _al_rechannel_matrix             [   0.75032]  0.000000 0.707107
-stdio    D         file_stdio.c:107  file_stdio_fopen                 [   0.75142] opening ../../sprites/sprite.png rb
-stdio    D         file_stdio.c:107  file_stdio_fopen                 [   0.77844] opening ../../sprites/sprite.png rb
-d3d      D         d3d_disp.cpp:1197 real_choose_bitmap_format        [   0.80575] Fake format
-d3d      D         d3d_disp.cpp:1197 real_choose_bitmap_format        [   0.80693] Fake format
-d3d      D         d3d_disp.cpp:1197 real_choose_bitmap_format        [   0.80775] Fake format
-d3d      D         d3d_disp.cpp:1197 real_choose_bitmap_format        [   0.80860] Fake format
-d3d      D         d3d_disp.cpp:1197 real_choose_bitmap_format        [   0.80939] Fake format
-d3d      D         d3d_disp.cpp:1197 real_choose_bitmap_format        [   0.81025] Fake format
-d3d      D         d3d_disp.cpp:1197 real_choose_bitmap_format        [   0.81130] Fake format
-d3d      D         d3d_disp.cpp:1197 real_choose_bitmap_format        [   0.81208] Fake format
-d3d      D         d3d_disp.cpp:1197 real_choose_bitmap_format        [   0.81300] Fake format
-d3d      D         d3d_disp.cpp:1205 real_choose_bitmap_format        [   0.81370] Alpha doesn't match
-d3d      D         d3d_disp.cpp:1212 real_choose_bitmap_format        [   0.81452] Adapter format is 23
-d3d      D         d3d_disp.cpp:1215 real_choose_bitmap_format        [   0.81544] Found a format
-d3d      I         d3d_disp.cpp:2386 d3d_create_bitmap                [   0.81620] Chose bitmap format 9
-dtor     D               dtor.c:196  _al_register_destructor          [   0.81733] added dtor for bitmap 0000029f97fd8530, func 00007ff8986b1bf8
-d3d      D          d3d_bmp.cpp:539  _al_d3d_sync_bitmap              [   0.83090] _al_d3d_sync_bitmap (system) ref count == 1
-d3d      D          d3d_bmp.cpp:545  _al_d3d_sync_bitmap              [   0.83189] _al_d3d_sync_bitmap (video) ref count == 1
-d3d      D         d3d_disp.cpp:1197 real_choose_bitmap_format        [   0.88061] Fake format
-d3d      D         d3d_disp.cpp:1197 real_choose_bitmap_format        [   0.88153] Fake format
-d3d      D         d3d_disp.cpp:1197 real_choose_bitmap_format        [   0.88242] Fake format
-d3d      D         d3d_disp.cpp:1197 real_choose_bitmap_format        [   0.88357] Fake format
-d3d      D         d3d_disp.cpp:1197 real_choose_bitmap_format        [   0.88448] Fake format
-d3d      D         d3d_disp.cpp:1197 real_choose_bitmap_format        [   0.88551] Fake format
-d3d      D         d3d_disp.cpp:1197 real_choose_bitmap_format        [   0.88657] Fake format
-d3d      D         d3d_disp.cpp:1197 real_choose_bitmap_format        [   0.88740] Fake format
-d3d      D         d3d_disp.cpp:1197 real_choose_bitmap_format        [   0.88870] Fake format
-d3d      D         d3d_disp.cpp:1205 real_choose_bitmap_format        [   0.88984] Alpha doesn't match
-d3d      D         d3d_disp.cpp:1212 real_choose_bitmap_format        [   0.89110] Adapter format is 23
-d3d      D         d3d_disp.cpp:1215 real_choose_bitmap_format        [   0.89223] Found a format
-d3d      I         d3d_disp.cpp:2386 d3d_create_bitmap                [   0.89310] Chose bitmap format 9
-font     D                ttf.c:243  alloc_glyph_region               [   0.89444] Glyph 38: 17x19 (20x20)
-font     D                ttf.c:287  alloc_glyph_region               [   0.89544] Locking glyph region: 0000029f97f4b570 0 0 20 20
-font     D                ttf.c:167  unlock_current_page              [   0.89760] Unlocking page: 0000029f97f4b570
-font     D                ttf.c:243  alloc_glyph_region               [   0.90094] Glyph 79: 7x19 (8x20)
-font     D                ttf.c:287  alloc_glyph_region               [   0.90195] Locking glyph region: 0000029f97f4b570 20 0 8 20
-font     D                ttf.c:167  unlock_current_page              [   0.90294] Unlocking page: 0000029f97f4b570
-font     D                ttf.c:243  alloc_glyph_region               [   0.90837] Glyph 76: 7x19 (8x20)
-font     D                ttf.c:287  alloc_glyph_region               [   0.90932] Locking glyph region: 0000029f97f4b570 28 0 8 20
-font     D                ttf.c:167  unlock_current_page              [   0.91037] Unlocking page: 0000029f97f4b570
-font     D                ttf.c:243  alloc_glyph_region               [   0.91557] Glyph 84: 14x19 (16x20)
-font     D                ttf.c:287  alloc_glyph_region               [   0.91664] Locking glyph region: 0000029f97f4b570 36 0 16 20
-font     D                ttf.c:167  unlock_current_page              [   0.91775] Unlocking page: 0000029f97f4b570
-font     D                ttf.c:243  alloc_glyph_region               [   0.92250] Glyph 88: 13x15 (16x16)
-font     D                ttf.c:287  alloc_glyph_region               [   0.92359] Locking glyph region: 0000029f97f4b570 52 0 16 16
-font     D                ttf.c:167  unlock_current_page              [   0.92470] Unlocking page: 0000029f97f4b570
-font     D                ttf.c:243  alloc_glyph_region               [   0.92978] Glyph 72: 15x15 (16x16)
-font     D                ttf.c:287  alloc_glyph_region               [   0.93075] Locking glyph region: 0000029f97f4b570 68 0 16 16
-font     D                ttf.c:167  unlock_current_page              [   0.93167] Unlocking page: 0000029f97f4b570
-font     D                ttf.c:475  cache_glyph                      [   0.93332] Glyph 3 has zero size.
-font     D                ttf.c:243  alloc_glyph_region               [   0.93814] Glyph 81: 13x15 (16x16)
-font     D                ttf.c:287  alloc_glyph_region               [   0.93919] Locking glyph region: 0000029f97f4b570 84 0 16 16
-font     D                ttf.c:167  unlock_current_page              [   0.94016] Unlocking page: 0000029f97f4b570
-font     D                ttf.c:243  alloc_glyph_region               [   0.94429] Glyph 82: 15x15 (16x16)
-font     D                ttf.c:287  alloc_glyph_region               [   0.94524] Locking glyph region: 0000029f97f4b570 100 0 16 16
-font     D                ttf.c:167  unlock_current_page              [   0.94631] Unlocking page: 0000029f97f4b570
-font     D                ttf.c:243  alloc_glyph_region               [   0.95135] Glyph 69: 14x19 (16x20)
-font     D                ttf.c:287  alloc_glyph_region               [   0.95240] Locking glyph region: 0000029f97f4b570 116 0 16 20
-font     D                ttf.c:167  unlock_current_page              [   0.95342] Unlocking page: 0000029f97f4b570
-font     D                ttf.c:243  alloc_glyph_region               [   0.95710] Glyph 87: 10x19 (12x20)
-font     D                ttf.c:287  alloc_glyph_region               [   0.95807] Locking glyph region: 0000029f97f4b570 132 0 12 20
-font     D                ttf.c:167  unlock_current_page              [   0.95900] Unlocking page: 0000029f97f4b570
-font     D                ttf.c:243  alloc_glyph_region               [   0.96996] Glyph 109: 15x18 (16x20)
-font     D                ttf.c:287  alloc_glyph_region               [   0.97113] Locking glyph region: 0000029f97f4b570 144 0 16 20
-font     D                ttf.c:167  unlock_current_page              [   0.97203] Unlocking page: 0000029f97f4b570
-font     D                ttf.c:243  alloc_glyph_region               [   0.97669] Glyph 83: 14x19 (16x20)
-font     D                ttf.c:287  alloc_glyph_region               [   0.97761] Locking glyph region: 0000029f97f4b570 160 0 16 20
-font     D                ttf.c:167  unlock_current_page              [   0.97842] Unlocking page: 0000029f97f4b570
-font     D                ttf.c:243  alloc_glyph_region               [   0.98295] Glyph 68: 15x15 (16x16)
-font     D                ttf.c:287  alloc_glyph_region               [   0.98386] Locking glyph region: 0000029f97f4b570 176 0 16 16
-font     D                ttf.c:167  unlock_current_page              [   0.98482] Unlocking page: 0000029f97f4b570
-font     D                ttf.c:243  alloc_glyph_region               [   0.98820] Glyph 85: 10x15 (12x16)
-font     D                ttf.c:287  alloc_glyph_region               [   0.98910] Locking glyph region: 0000029f97f4b570 192 0 12 16
-font     D                ttf.c:167  unlock_current_page              [   0.99039] Unlocking page: 0000029f97f4b570
-font     D                ttf.c:243  alloc_glyph_region               [   0.99496] Glyph 70: 14x15 (16x16)
-font     D                ttf.c:287  alloc_glyph_region               [   0.99628] Locking glyph region: 0000029f97f4b570 204 0 16 16
-font     D                ttf.c:167  unlock_current_page              [   0.99738] Unlocking page: 0000029f97f4b570
-font     D                ttf.c:243  alloc_glyph_region               [   1.00170] Glyph 18: 10x19 (12x20)
-font     D                ttf.c:287  alloc_glyph_region               [   1.00267] Locking glyph region: 0000029f97f4b570 220 0 12 20
-font     D                ttf.c:167  unlock_current_page              [   1.00377] Unlocking page: 0000029f97f4b570
-font     D                ttf.c:243  alloc_glyph_region               [   1.00834] Glyph 86: 14x15 (16x16)
-font     D                ttf.c:287  alloc_glyph_region               [   1.00913] Locking glyph region: 0000029f97f4b570 232 0 16 16
-font     D                ttf.c:167  unlock_current_page              [   1.01004] Unlocking page: 0000029f97f4b570
-font     D                ttf.c:243  alloc_glyph_region               [   1.01512] Glyph 80: 19x15 (20x16)
-font     D                ttf.c:287  alloc_glyph_region               [   1.01602] Locking glyph region: 0000029f97f4b570 248 0 20 16
-font     D                ttf.c:167  unlock_current_page              [   1.01699] Unlocking page: 0000029f97f4b570
-font     D                ttf.c:243  alloc_glyph_region               [   1.02812] Glyph 48: 19x19 (20x20)
-font     D                ttf.c:287  alloc_glyph_region               [   1.02917] Locking glyph region: 0000029f97f4b570 268 0 20 20
-font     D                ttf.c:167  unlock_current_page              [   1.03876] Unlocking page: 0000029f97f4b570
-font     D                ttf.c:243  alloc_glyph_region               [   1.04228] Glyph 29: 7x14 (8x16)
-font     D                ttf.c:287  alloc_glyph_region               [   1.04333] Locking glyph region: 0000029f97f4b570 288 0 8 16
-font     D                ttf.c:167  unlock_current_page              [   1.04452] Unlocking page: 0000029f97f4b570
-font     D                ttf.c:243  alloc_glyph_region               [   1.04812] Glyph 11: 9x23 (12x24)
-font     D                ttf.c:287  alloc_glyph_region               [   1.04902] Locking glyph region: 0000029f97f4b570 296 0 12 24
-font     D                ttf.c:167  unlock_current_page              [   1.04991] Unlocking page: 0000029f97f4b570
-font     D                ttf.c:243  alloc_glyph_region               [   1.05520] Glyph 19: 15x19 (16x20)
-font     D                ttf.c:287  alloc_glyph_region               [   1.05617] Locking glyph region: 0000029f97f4b570 308 0 16 20
-font     D                ttf.c:167  unlock_current_page              [   1.05713] Unlocking page: 0000029f97f4b570
-font     D                ttf.c:243  alloc_glyph_region               [   1.06060] Glyph 15: 7x9 (8x12)
-font     D                ttf.c:287  alloc_glyph_region               [   1.06160] Locking glyph region: 0000029f97f4b570 324 0 8 12
-font     D                ttf.c:167  unlock_current_page              [   1.06251] Unlocking page: 0000029f97f4b570
-font     D                ttf.c:243  alloc_glyph_region               [   1.06615] Glyph 12: 9x23 (12x24)
-font     D                ttf.c:287  alloc_glyph_region               [   1.06699] Locking glyph region: 0000029f97f4b570 332 0 12 24
-font     D                ttf.c:167  unlock_current_page              [   1.06790] Unlocking page: 0000029f97f4b570
-font     D                ttf.c:243  alloc_glyph_region               [   1.07159] Glyph 95: 7x23 (8x24)
-font     D                ttf.c:287  alloc_glyph_region               [   1.07252] Locking glyph region: 0000029f97f4b570 344 0 8 24
-font     D                ttf.c:167  unlock_current_page              [   1.07360] Unlocking page: 0000029f97f4b570
-font     D                ttf.c:243  alloc_glyph_region               [   1.07886] Glyph 71: 14x19 (16x20)
-font     D                ttf.c:287  alloc_glyph_region               [   1.07997] Locking glyph region: 0000029f97f4b570 352 0 16 20
-font     D                ttf.c:167  unlock_current_page              [   1.08100] Unlocking page: 0000029f97f4b570
-font     D                ttf.c:243  alloc_glyph_region               [   1.08659] Glyph 22: 15x19 (16x20)
-font     D                ttf.c:287  alloc_glyph_region               [   1.08794] Locking glyph region: 0000029f97f4b570 368 0 16 20
-font     D                ttf.c:167  unlock_current_page              [   1.08881] Unlocking page: 0000029f97f4b570
-font     D                ttf.c:243  alloc_glyph_region               [   1.09295] Glyph 23: 15x19 (16x20)
-font     D                ttf.c:287  alloc_glyph_region               [   1.09395] Locking glyph region: 0000029f97f4b570 384 0 16 20
-font     D                ttf.c:167  unlock_current_page              [   1.09496] Unlocking page: 0000029f97f4b570
-font     D                ttf.c:243  alloc_glyph_region               [   1.10028] Glyph 25: 15x19 (16x20)
-font     D                ttf.c:287  alloc_glyph_region               [   1.10133] Locking glyph region: 0000029f97f4b570 400 0 16 20
-font     D                ttf.c:167  unlock_current_page              [   1.10234] Unlocking page: 0000029f97f4b570
-font     D                ttf.c:243  alloc_glyph_region               [   1.10752] Glyph 27: 15x19 (16x20)
-font     D                ttf.c:287  alloc_glyph_region               [   1.10849] Locking glyph region: 0000029f97f4b570 416 0 16 20
-font     D                ttf.c:167  unlock_current_page              [   1.10941] Unlocking page: 0000029f97f4b570
-font     D                ttf.c:243  alloc_glyph_region               [   1.12094] Glyph 55: 16x19 (16x20)
-font     D                ttf.c:287  alloc_glyph_region               [   1.12205] Locking glyph region: 0000029f97f4b570 432 0 16 20
-font     D                ttf.c:167  unlock_current_page              [   1.12481] Unlocking page: 0000029f97f4b570
-font     D                ttf.c:243  alloc_glyph_region               [   1.12991] Glyph 54: 17x19 (20x20)
-font     D                ttf.c:287  alloc_glyph_region               [   1.13086] Locking glyph region: 0000029f97f4b570 448 0 20 20
-font     D                ttf.c:167  unlock_current_page              [   1.13181] Unlocking page: 0000029f97f4b570
-d3d      D          d3d_bmp.cpp:539  _al_d3d_sync_bitmap              [   1.13783] _al_d3d_sync_bitmap (system) ref count == 1
-d3d      D          d3d_bmp.cpp:545  _al_d3d_sync_bitmap              [   1.13889] _al_d3d_sync_bitmap (video) ref count == 1
-d3d      D          d3d_bmp.cpp:539  _al_d3d_sync_bitmap              [   1.14067] _al_d3d_sync_bitmap (system) ref count == 1
-d3d      D          d3d_bmp.cpp:545  _al_d3d_sync_bitmap              [   1.14174] _al_d3d_sync_bitmap (video) ref count == 1
-font     D                ttf.c:243  alloc_glyph_region               [   4.26659] Glyph 26: 15x19 (16x20)
-font     D                ttf.c:287  alloc_glyph_region               [   4.26869] Locking glyph region: 0000029f97f4b570 468 0 16 20
-font     D                ttf.c:167  unlock_current_page              [   4.27072] Unlocking page: 0000029f97f4b570
-d3d      D          d3d_bmp.cpp:539  _al_d3d_sync_bitmap              [   4.27593] _al_d3d_sync_bitmap (system) ref count == 1
-d3d      D          d3d_bmp.cpp:545  _al_d3d_sync_bitmap              [   4.27831] _al_d3d_sync_bitmap (video) ref count == 1
-font     D                ttf.c:243  alloc_glyph_region               [   4.28999] Glyph 20: 10x19 (12x20)
-font     D                ttf.c:287  alloc_glyph_region               [   4.29212] Locking glyph region: 0000029f97f4b570 484 0 12 20
-font     D                ttf.c:167  unlock_current_page              [   4.29406] Unlocking page: 0000029f97f4b570
-d3d      D          d3d_bmp.cpp:539  _al_d3d_sync_bitmap              [   4.30142] _al_d3d_sync_bitmap (system) ref count == 1
-d3d      D          d3d_bmp.cpp:545  _al_d3d_sync_bitmap              [   4.30427] _al_d3d_sync_bitmap (video) ref count == 1
-font     D                ttf.c:243  alloc_glyph_region               [   4.32116] Glyph 24: 15x19 (16x20)
-font     D                ttf.c:287  alloc_glyph_region               [   4.32342] Locking glyph region: 0000029f97f4b570 496 0 16 20
-font     D                ttf.c:167  unlock_current_page              [   4.32533] Unlocking page: 0000029f97f4b570
-d3d      D          d3d_bmp.cpp:539  _al_d3d_sync_bitmap              [   4.32994] _al_d3d_sync_bitmap (system) ref count == 1
-d3d      D          d3d_bmp.cpp:545  _al_d3d_sync_bitmap              [   4.33215] _al_d3d_sync_bitmap (video) ref count == 1
-font     D                ttf.c:243  alloc_glyph_region               [   4.34843] Glyph 21: 15x19 (16x20)
-font     D                ttf.c:287  alloc_glyph_region               [   4.35085] Locking glyph region: 0000029f97f4b570 0 24 16 20
-font     D                ttf.c:167  unlock_current_page              [   4.35353] Unlocking page: 0000029f97f4b570
-d3d      D          d3d_bmp.cpp:539  _al_d3d_sync_bitmap              [   4.35845] _al_d3d_sync_bitmap (system) ref count == 1
-d3d      D          d3d_bmp.cpp:545  _al_d3d_sync_bitmap              [   4.36117] _al_d3d_sync_bitmap (video) ref count == 1
-font     D                ttf.c:243  alloc_glyph_region               [   4.51989] Glyph 28: 15x19 (16x20)
-font     D                ttf.c:287  alloc_glyph_region               [   4.52226] Locking glyph region: 0000029f97f4b570 16 24 16 20
-font     D                ttf.c:167  unlock_current_page              [   4.52475] Unlocking page: 0000029f97f4b570
-d3d      D          d3d_bmp.cpp:539  _al_d3d_sync_bitmap              [   4.52936] _al_d3d_sync_bitmap (system) ref count == 1
-d3d      D          d3d_bmp.cpp:545  _al_d3d_sync_bitmap              [   4.53161] _al_d3d_sync_bitmap (video) ref count == 1
-dtor     D               dtor.c:227  _al_unregister_destructor        [  10.96338] removed dtor for sample_instance 0000029f97f3ef60
-dtor     D               dtor.c:227  _al_unregister_destructor        [  10.97027] removed dtor for sample 0000029f97f3c6e0
-dtor     D               dtor.c:227  _al_unregister_destructor        [  10.97318] removed dtor for bitmap 0000029f97fd8530
-dtor     D               dtor.c:227  _al_unregister_destructor        [  10.97809] removed dtor for ttf_font 0000029f97f3c650
-dtor     D               dtor.c:227  _al_unregister_destructor        [  10.98896] removed dtor for timer 0000029f97f3d980
-dtor     D               dtor.c:227  _al_unregister_destructor        [  10.99149] removed dtor for queue 0000029f97f3d8b0
-d3d      I         d3d_disp.cpp:910  d3d_destroy_display              [  10.99370] destroying display 0000029f96779400 (current 0000000000000000)
-d3d      D         d3d_disp.cpp:894  d3d_destroy_display_internals    [  11.00214] waiting for display 0000029f96779400's thread to end
-d3d      W         d3d_disp.cpp:603  d3d_destroy_device               [  11.08808] d3d_destroy_device: ref count not 0
-d3d      W         d3d_disp.cpp:603  d3d_destroy_device               [  11.09181] d3d_destroy_device: ref count not 0
-d3d      I         d3d_disp.cpp:1557 d3d_display_thread_proc          [  11.12774] d3d display thread exits
-dtor     D               dtor.c:227  _al_unregister_destructor        [  11.13053] removed dtor for sample_instance 0000029f97f3ee40
-dtor     D               dtor.c:227  _al_unregister_destructor        [  11.13334] removed dtor for mixer 0000029f97f3ec00
-audio-dsound D           dsound.cpp:539  _dsound_stop_voice               [  11.13677] Stopping voice
-audio-dsound D           dsound.cpp:556  _dsound_stop_voice               [  11.13988] Joining thread
-audio-dsound D           dsound.cpp:562  _dsound_stop_voice               [  11.15072] Joined thread
-audio-dsound D           dsound.cpp:564  _dsound_stop_voice               [  11.15415] Destroying thread
-audio-dsound D           dsound.cpp:566  _dsound_stop_voice               [  11.15736] Thread destroyed
-audio-dsound D           dsound.cpp:573  _dsound_stop_voice               [  11.16021] Releasing buffer
-audio-dsound I           dsound.cpp:577  _dsound_stop_voice               [  11.16367] Voice stopped
-dtor     D               dtor.c:227  _al_unregister_destructor        [  11.16623] removed dtor for voice 0000029f97f3d7a0
-audio-dsound D           dsound.cpp:391  _dsound_deallocate_voice         [  11.16892] Deallocating voice
-audio-dsound D           dsound.cpp:396  _dsound_deallocate_voice         [  11.17162] Deallocated voice
-audio-dsound D           dsound.cpp:304  _dsound_close                    [  11.17434] Releasing device
-audio-dsound D           dsound.cpp:309  _dsound_close                    [  11.19303] Released device
-audio-dsound I           dsound.cpp:310  _dsound_close                    [  11.19568] DirectSound closed
+audio-dsound I           dsound.cpp:275  _dsound_open                     [   0.00284] Starting DirectSound...
+audio-dsound D           dsound.cpp:288  _dsound_open                     [   0.07161] DirectSoundCreate8 succeeded
+audio-dsound I           dsound.cpp:77   get_window                       [   0.07257] Using desktop window: 000000000001000c
+audio    I              audio.c:391  do_install_audio                 [   0.07302] Using DirectSound driver
+audio-dsound D           dsound.cpp:322  _dsound_allocate_voice           [   0.07398] Allocating voice
+audio-dsound D           dsound.cpp:381  _dsound_allocate_voice           [   0.07432] Allocated voice
+dtor     D               dtor.c:196  _al_register_destructor          [   0.07460] added dtor for voice 000001f5c9a07d80, func 00007ffd21d75bf2
+dtor     D               dtor.c:196  _al_register_destructor          [   0.07485] added dtor for mixer 000001f5c82475b0, func 00007ffd21d70d58
+audio-dsound D           dsound.cpp:477  _dsound_start_voice              [   0.07511] Starting voice
+audio-dsound D           dsound.cpp:505  _dsound_start_voice              [   0.07540] CreateSoundBuffer
+audio-dsound D           dsound.cpp:513  _dsound_start_voice              [   0.07748] CreateSoundBuffer succeeded
+audio-dsound D           dsound.cpp:519  _dsound_start_voice              [   0.07785] Starting _dsound_update thread
+audio-dsound I           dsound.cpp:529  _dsound_start_voice              [   0.07820] Voice started
+dtor     D               dtor.c:196  _al_register_destructor          [   0.07848] added dtor for sample_instance 000001f5c8247710, func 00007ffd21d6997c
+audio    D          kcm_mixer.c:121  _al_rechannel_matrix             [   0.07902] sample matrix:
+audio    D          kcm_mixer.c:127  _al_rechannel_matrix             [   0.07933] 
+audio    D          kcm_mixer.c:127  _al_rechannel_matrix             [   0.07958] 
+stdio    D         file_stdio.c:107  file_stdio_fopen                 [   0.07991] opening sons/sound.wav rb
+stdio    D         file_stdio.c:107  file_stdio_fopen                 [   0.08083] opening sons/sound.wav rb
+wav      E                wav.c:310  _al_load_wav                     [   0.08149] Unable to open sons/sound.wav for reading.
+stdio    D         file_stdio.c:107  file_stdio_fopen                 [   0.08178] opening ../../sons/sound.wav rb
+stdio    D         file_stdio.c:107  file_stdio_fopen                 [   0.09671] opening ../../sons/sound.wav rb
+wav      E                wav.c:121  wav_open                         [   0.10764] Bad RIFF type.
+dtor     D               dtor.c:196  _al_register_destructor          [   0.10804] added dtor for sample 000001f5c9a07910, func 00007ffd21d723d8
+audio    D          kcm_mixer.c:121  _al_rechannel_matrix             [   0.11371] sample matrix:
+audio    D          kcm_mixer.c:127  _al_rechannel_matrix             [   0.11419]  0.707107 0.000000
+audio    D          kcm_mixer.c:127  _al_rechannel_matrix             [   0.11448]  0.000000 0.707107
+audio    D          kcm_mixer.c:121  _al_rechannel_matrix             [   0.11478] sample matrix:
+audio    D          kcm_mixer.c:127  _al_rechannel_matrix             [   0.11517]  0.176777 0.000000
+audio    D          kcm_mixer.c:127  _al_rechannel_matrix             [   0.11547]  0.000000 0.176777
+system   D            wsystem.c:891  _al_win_safe_load_library        [   0.11698] PathFindOnPath found: C:\WINDOWS\system32\d3d9.dll
+system   D            wsystem.c:797  load_library_at_path             [   0.11769] Calling LoadLibrary C:\WINDOWS\system32\d3d9.dll
+system   I            wsystem.c:800  load_library_at_path             [   0.12539] Loaded C:\WINDOWS\system32\d3d9.dll
+d3d      I         d3d_disp.cpp:679  d3d_init_display                 [   0.16021] Render-to-texture: 1
+d3d      I         d3d_disp.cpp:1780 d3d_create_display_locked        [   0.16190] faux_fullscreen=0
+d3d      D         d3d_disp.cpp:1781 d3d_create_display_locked        [   0.16226] al_display=000001f5c824ce60
+d3d      D         d3d_disp.cpp:1782 d3d_create_display_locked        [   0.16256] al_display->vt=000001f5c9a9aa70
+d3d      I d3d_display_formats.cpp:144  _al_d3d_generate_display_format_list [   0.16574] found 64 format combinations
+display  D   display_settings.c:214  debug_display_settings           [   0.16627] color: 32 (rgba 8880), depth: 0, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:529  _al_score_display_settings       [   0.16669] Score is : 897
+display  D   display_settings.c:214  debug_display_settings           [   0.16703] color: 32 (rgba 8880), depth: 0, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:529  _al_score_display_settings       [   0.16741] Score is : 897
+display  D   display_settings.c:214  debug_display_settings           [   0.16771] color: 32 (rgba 8880), depth: 24, stencil: 8, acc: 0000, samples: 0/0
+display  D   display_settings.c:529  _al_score_display_settings       [   0.16802] Score is : 897
+display  D   display_settings.c:214  debug_display_settings           [   0.16832] color: 32 (rgba 8880), depth: 24, stencil: 8, acc: 0000, samples: 0/0
+display  D   display_settings.c:529  _al_score_display_settings       [   0.16867] Score is : 897
+display  D   display_settings.c:214  debug_display_settings           [   0.16897] color: 32 (rgba 8880), depth: 24, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:529  _al_score_display_settings       [   0.16928] Score is : 897
+display  D   display_settings.c:214  debug_display_settings           [   0.16958] color: 32 (rgba 8880), depth: 24, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:529  _al_score_display_settings       [   0.16985] Score is : 897
+display  D   display_settings.c:214  debug_display_settings           [   0.17012] color: 32 (rgba 8880), depth: 16, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:529  _al_score_display_settings       [   0.17059] Score is : 897
+display  D   display_settings.c:214  debug_display_settings           [   0.17090] color: 32 (rgba 8880), depth: 16, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:529  _al_score_display_settings       [   0.17138] Score is : 897
+display  D   display_settings.c:214  debug_display_settings           [   0.17169] color: 16 (rgba 5650), depth: 0, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:529  _al_score_display_settings       [   0.17205] Score is : 897
+display  D   display_settings.c:214  debug_display_settings           [   0.17232] color: 16 (rgba 5650), depth: 0, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:529  _al_score_display_settings       [   0.17267] Score is : 897
+display  D   display_settings.c:214  debug_display_settings           [   0.17294] color: 16 (rgba 5650), depth: 24, stencil: 8, acc: 0000, samples: 0/0
+display  D   display_settings.c:529  _al_score_display_settings       [   0.17323] Score is : 897
+display  D   display_settings.c:214  debug_display_settings           [   0.17349] color: 16 (rgba 5650), depth: 24, stencil: 8, acc: 0000, samples: 0/0
+display  D   display_settings.c:529  _al_score_display_settings       [   0.17373] Score is : 897
+display  D   display_settings.c:214  debug_display_settings           [   0.17397] color: 16 (rgba 5650), depth: 24, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:529  _al_score_display_settings       [   0.17420] Score is : 897
+display  D   display_settings.c:214  debug_display_settings           [   0.17462] color: 16 (rgba 5650), depth: 24, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:529  _al_score_display_settings       [   0.17486] Score is : 897
+display  D   display_settings.c:214  debug_display_settings           [   0.17528] color: 16 (rgba 5650), depth: 16, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:529  _al_score_display_settings       [   0.17553] Score is : 897
+display  D   display_settings.c:214  debug_display_settings           [   0.17579] color: 16 (rgba 5650), depth: 16, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:529  _al_score_display_settings       [   0.17613] Score is : 897
+display  D   display_settings.c:214  debug_display_settings           [   0.17643] color: 32 (rgba 8880), depth: 0, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:400  _al_score_display_settings       [   0.17666] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.17689] color: 32 (rgba 8880), depth: 0, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:400  _al_score_display_settings       [   0.17712] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.17737] color: 32 (rgba 8880), depth: 24, stencil: 8, acc: 0000, samples: 0/0
+display  D   display_settings.c:400  _al_score_display_settings       [   0.17760] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.17793] color: 32 (rgba 8880), depth: 24, stencil: 8, acc: 0000, samples: 0/0
+display  D   display_settings.c:400  _al_score_display_settings       [   0.17822] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.17852] color: 32 (rgba 8880), depth: 24, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:400  _al_score_display_settings       [   0.17874] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.17898] color: 32 (rgba 8880), depth: 24, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:400  _al_score_display_settings       [   0.17930] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.17974] color: 32 (rgba 8880), depth: 16, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:400  _al_score_display_settings       [   0.18009] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.18047] color: 32 (rgba 8880), depth: 16, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:400  _al_score_display_settings       [   0.18073] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.18098] color: 16 (rgba 5650), depth: 0, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:400  _al_score_display_settings       [   0.18123] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.18148] color: 16 (rgba 5650), depth: 0, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:400  _al_score_display_settings       [   0.18181] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.18211] color: 16 (rgba 5650), depth: 24, stencil: 8, acc: 0000, samples: 0/0
+display  D   display_settings.c:400  _al_score_display_settings       [   0.18236] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.18261] color: 16 (rgba 5650), depth: 24, stencil: 8, acc: 0000, samples: 0/0
+display  D   display_settings.c:400  _al_score_display_settings       [   0.18284] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.18338] color: 16 (rgba 5650), depth: 24, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:400  _al_score_display_settings       [   0.18383] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.18417] color: 16 (rgba 5650), depth: 24, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:400  _al_score_display_settings       [   0.18446] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.18479] color: 16 (rgba 5650), depth: 16, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:400  _al_score_display_settings       [   0.18516] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.18547] color: 16 (rgba 5650), depth: 16, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:400  _al_score_display_settings       [   0.18573] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.18611] color: 32 (rgba 8880), depth: 0, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:529  _al_score_display_settings       [   0.18652] Score is : 769
+display  D   display_settings.c:214  debug_display_settings           [   0.18689] color: 32 (rgba 8880), depth: 0, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:529  _al_score_display_settings       [   0.18721] Score is : 769
+display  D   display_settings.c:214  debug_display_settings           [   0.18753] color: 32 (rgba 8880), depth: 24, stencil: 8, acc: 0000, samples: 0/0
+display  D   display_settings.c:529  _al_score_display_settings       [   0.18780] Score is : 769
+display  D   display_settings.c:214  debug_display_settings           [   0.18814] color: 32 (rgba 8880), depth: 24, stencil: 8, acc: 0000, samples: 0/0
+display  D   display_settings.c:529  _al_score_display_settings       [   0.18846] Score is : 769
+display  D   display_settings.c:214  debug_display_settings           [   0.18870] color: 32 (rgba 8880), depth: 24, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:529  _al_score_display_settings       [   0.18894] Score is : 769
+display  D   display_settings.c:214  debug_display_settings           [   0.18918] color: 32 (rgba 8880), depth: 24, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:529  _al_score_display_settings       [   0.18940] Score is : 769
+display  D   display_settings.c:214  debug_display_settings           [   0.18968] color: 32 (rgba 8880), depth: 16, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:529  _al_score_display_settings       [   0.19002] Score is : 769
+display  D   display_settings.c:214  debug_display_settings           [   0.19031] color: 32 (rgba 8880), depth: 16, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:529  _al_score_display_settings       [   0.19057] Score is : 769
+display  D   display_settings.c:214  debug_display_settings           [   0.19082] color: 16 (rgba 5650), depth: 0, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:529  _al_score_display_settings       [   0.19123] Score is : 769
+display  D   display_settings.c:214  debug_display_settings           [   0.19148] color: 16 (rgba 5650), depth: 0, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:529  _al_score_display_settings       [   0.19182] Score is : 769
+display  D   display_settings.c:214  debug_display_settings           [   0.19210] color: 16 (rgba 5650), depth: 24, stencil: 8, acc: 0000, samples: 0/0
+display  D   display_settings.c:529  _al_score_display_settings       [   0.19235] Score is : 769
+display  D   display_settings.c:214  debug_display_settings           [   0.19258] color: 16 (rgba 5650), depth: 24, stencil: 8, acc: 0000, samples: 0/0
+display  D   display_settings.c:529  _al_score_display_settings       [   0.19282] Score is : 769
+display  D   display_settings.c:214  debug_display_settings           [   0.19310] color: 16 (rgba 5650), depth: 24, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:529  _al_score_display_settings       [   0.19346] Score is : 769
+display  D   display_settings.c:214  debug_display_settings           [   0.19374] color: 16 (rgba 5650), depth: 24, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:529  _al_score_display_settings       [   0.19398] Score is : 769
+display  D   display_settings.c:214  debug_display_settings           [   0.19421] color: 16 (rgba 5650), depth: 16, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:529  _al_score_display_settings       [   0.19458] Score is : 769
+display  D   display_settings.c:214  debug_display_settings           [   0.19492] color: 16 (rgba 5650), depth: 16, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:529  _al_score_display_settings       [   0.19533] Score is : 769
+display  D   display_settings.c:214  debug_display_settings           [   0.19558] color: 32 (rgba 8880), depth: 0, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:400  _al_score_display_settings       [   0.19582] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.19609] color: 32 (rgba 8880), depth: 0, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:400  _al_score_display_settings       [   0.19635] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.19659] color: 32 (rgba 8880), depth: 24, stencil: 8, acc: 0000, samples: 0/0
+display  D   display_settings.c:400  _al_score_display_settings       [   0.19692] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.19724] color: 32 (rgba 8880), depth: 24, stencil: 8, acc: 0000, samples: 0/0
+display  D   display_settings.c:400  _al_score_display_settings       [   0.19751] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.19774] color: 32 (rgba 8880), depth: 24, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:400  _al_score_display_settings       [   0.19798] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.19821] color: 32 (rgba 8880), depth: 24, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:400  _al_score_display_settings       [   0.19846] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.19880] color: 32 (rgba 8880), depth: 16, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:400  _al_score_display_settings       [   0.19911] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.19944] color: 32 (rgba 8880), depth: 16, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:400  _al_score_display_settings       [   0.19968] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.19991] color: 16 (rgba 5650), depth: 0, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:400  _al_score_display_settings       [   0.20017] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.20043] color: 16 (rgba 5650), depth: 0, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:400  _al_score_display_settings       [   0.20069] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.20093] color: 16 (rgba 5650), depth: 24, stencil: 8, acc: 0000, samples: 0/0
+display  D   display_settings.c:400  _al_score_display_settings       [   0.20142] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.20173] color: 16 (rgba 5650), depth: 24, stencil: 8, acc: 0000, samples: 0/0
+display  D   display_settings.c:400  _al_score_display_settings       [   0.20199] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.20222] color: 16 (rgba 5650), depth: 24, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:400  _al_score_display_settings       [   0.20248] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.20272] color: 16 (rgba 5650), depth: 24, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:400  _al_score_display_settings       [   0.20318] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.20350] color: 16 (rgba 5650), depth: 16, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:400  _al_score_display_settings       [   0.20378] Single Buffer requirement not met.
+display  D   display_settings.c:214  debug_display_settings           [   0.20403] color: 16 (rgba 5650), depth: 16, stencil: 0, acc: 0000, samples: 0/0
+display  D   display_settings.c:400  _al_score_display_settings       [   0.20429] Single Buffer requirement not met.
+d3d      D         d3d_disp.cpp:1677 d3d_create_display_internals     [   0.20453] Trying format 0.
+d3d      I         d3d_disp.cpp:1353 d3d_display_thread_proc          [   0.20506] Chose a display format: 23
+d3d      I         d3d_disp.cpp:1422 d3d_display_thread_proc          [   0.20540] Normal window.
+d3d      I         d3d_disp.cpp:786  d3d_create_device                [   0.23160] Using no depth stencil buffer
+d3d      D         d3d_disp.cpp:848  d3d_create_device                [   0.26422] BeginScene succeeded in create_device
+d3d      D         d3d_disp.cpp:856  d3d_create_device                [   0.26481] Success
+d3d      D         d3d_disp.cpp:1703 d3d_create_display_internals     [   0.26535] Resumed after wait.
+d3d      I         d3d_disp.cpp:1736 d3d_create_display_internals     [   0.26579] Format 0 succeeded.
+d3d      D         d3d_disp.cpp:1767 d3d_create_display_internals     [   0.26614] Returning d3d_display: 000001f5c824ce60
+d3d      D         d3d_disp.cpp:1792 d3d_create_display_locked        [   0.26649] al_display=000001f5c824ce60
+d3d      D         d3d_disp.cpp:1793 d3d_create_display_locked        [   0.26677] al_display->vt=000001f5c9a9aa70
+system   D            wsystem.c:891  _al_win_safe_load_library        [   0.26889] PathFindOnPath found: C:\WINDOWS\system32\d3dx9_43.dll
+system   D            wsystem.c:797  load_library_at_path             [   0.26961] Calling LoadLibrary C:\WINDOWS\system32\d3dx9_43.dll
+system   I            wsystem.c:800  load_library_at_path             [   0.27427] Loaded C:\WINDOWS\system32\d3dx9_43.dll
+d3dx9    I        d3d_d3dx9.cpp:88   _imp_load_d3dx9_module_version   [   0.27480] Module "d3dx9_43.dll" loaded.
+dtor     D               dtor.c:196  _al_register_destructor          [   0.27529] added dtor for queue 000001f5c9aa4c80, func 00007ffd21c3cd4e
+dtor     D               dtor.c:196  _al_register_destructor          [   0.27560] added dtor for timer 000001f5c9aa5100, func 00007ffd21c50ffa
+dtor     D               dtor.c:196  _al_register_destructor          [   0.27662] added dtor for bitmap 000001f5c9aa51b0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.27789] added dtor for bitmap 000001f5c9abee70, func 00007ffd21c11bf8
+d3d      D         d3d_disp.cpp:1197 real_choose_bitmap_format        [   0.27955] Fake format
+d3d      D         d3d_disp.cpp:1197 real_choose_bitmap_format        [   0.28009] Fake format
+d3d      D         d3d_disp.cpp:1197 real_choose_bitmap_format        [   0.28060] Fake format
+d3d      D         d3d_disp.cpp:1197 real_choose_bitmap_format        [   0.28095] Fake format
+d3d      D         d3d_disp.cpp:1197 real_choose_bitmap_format        [   0.28134] Fake format
+d3d      D         d3d_disp.cpp:1197 real_choose_bitmap_format        [   0.28180] Fake format
+d3d      D         d3d_disp.cpp:1197 real_choose_bitmap_format        [   0.28219] Fake format
+d3d      D         d3d_disp.cpp:1197 real_choose_bitmap_format        [   0.28257] Fake format
+d3d      D         d3d_disp.cpp:1197 real_choose_bitmap_format        [   0.28300] Fake format
+d3d      D         d3d_disp.cpp:1205 real_choose_bitmap_format        [   0.28345] Alpha doesn't match
+d3d      D         d3d_disp.cpp:1212 real_choose_bitmap_format        [   0.28393] Adapter format is 23
+d3d      D         d3d_disp.cpp:1215 real_choose_bitmap_format        [   0.28471] Found a format
+d3d      I         d3d_disp.cpp:2386 d3d_create_bitmap                [   0.28556] Chose bitmap format 9
+dtor     D               dtor.c:196  _al_register_destructor          [   0.28642] added dtor for bitmap 000001f5c9ad8eb0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.28793] added dtor for sub_bitmap 000001f5c9ad90c0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.28841] added dtor for sub_bitmap 000001f5c9ad9280, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.28873] added dtor for sub_bitmap 000001f5c9ad9440, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.28901] added dtor for sub_bitmap 000001f5c9ad9600, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.28930] added dtor for sub_bitmap 000001f5c9ad97c0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.28961] added dtor for sub_bitmap 000001f5c9ad9980, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.28998] added dtor for sub_bitmap 000001f5c9ad9b40, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.29036] added dtor for sub_bitmap 000001f5c9adccc0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.29084] added dtor for sub_bitmap 000001f5cef33680, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.29135] added dtor for sub_bitmap 000001f5cef33840, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.29171] added dtor for sub_bitmap 000001f5cef33a00, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.29226] added dtor for sub_bitmap 000001f5cef33bc0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.29268] added dtor for sub_bitmap 000001f5cef33d80, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.29297] added dtor for sub_bitmap 000001f5cef33f40, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.29324] added dtor for sub_bitmap 000001f5c9ad9d50, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.29350] added dtor for sub_bitmap 000001f5c9ada7d0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.29375] added dtor for sub_bitmap 000001f5c9ad9f10, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.29411] added dtor for sub_bitmap 000001f5c9ada990, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.29435] added dtor for sub_bitmap 000001f5c9ada0d0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.29473] added dtor for sub_bitmap 000001f5c9ada290, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.29498] added dtor for sub_bitmap 000001f5c9ada450, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.29526] added dtor for sub_bitmap 000001f5c9ada610, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.29553] added dtor for sub_bitmap 000001f5c9ade590, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.29594] added dtor for sub_bitmap 000001f5c9ade050, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.29629] added dtor for sub_bitmap 000001f5c9add090, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.29656] added dtor for sub_bitmap 000001f5c9ade3d0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.29685] added dtor for sub_bitmap 000001f5c9adead0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.29713] added dtor for sub_bitmap 000001f5c9ade210, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.29740] added dtor for sub_bitmap 000001f5c9addb10, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.29777] added dtor for sub_bitmap 000001f5c9add250, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.29803] added dtor for sub_bitmap 000001f5c9adec90, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.29839] added dtor for sub_bitmap 000001f5c9ade750, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.29866] added dtor for sub_bitmap 000001f5c9ade910, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.29891] added dtor for sub_bitmap 000001f5c9add410, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.29917] added dtor for sub_bitmap 000001f5c9adced0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.29945] added dtor for sub_bitmap 000001f5c9add950, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.30010] added dtor for sub_bitmap 000001f5c9add5d0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.30090] added dtor for sub_bitmap 000001f5c9add790, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.30132] added dtor for sub_bitmap 000001f5c9addcd0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.30163] added dtor for sub_bitmap 000001f5c9adde90, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.30193] added dtor for sub_bitmap 000001f5c9ae0330, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.30230] added dtor for sub_bitmap 000001f5c9adf6f0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.30255] added dtor for sub_bitmap 000001f5c9ae0170, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.30321] added dtor for sub_bitmap 000001f5c9ae0bf0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.30361] added dtor for sub_bitmap 000001f5c9adfc30, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.30405] added dtor for sub_bitmap 000001f5c9adfdf0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.30435] added dtor for sub_bitmap 000001f5c9ae0870, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.30466] added dtor for sub_bitmap 000001f5c9ae0f70, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.30507] added dtor for sub_bitmap 000001f5c9ae04f0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.30537] added dtor for sub_bitmap 000001f5c9ae0a30, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.30563] added dtor for sub_bitmap 000001f5c9ae0db0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.30603] added dtor for sub_bitmap 000001f5c9adf8b0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.30628] added dtor for sub_bitmap 000001f5c9ae06b0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.30652] added dtor for sub_bitmap 000001f5c9ae1130, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.30689] added dtor for sub_bitmap 000001f5c9adfa70, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.30715] added dtor for sub_bitmap 000001f5c9ae12f0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.30753] added dtor for sub_bitmap 000001f5c9adffb0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.30791] added dtor for sub_bitmap 000001f5c9ae14b0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.30818] added dtor for sub_bitmap 000001f5c9ae2880, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.30842] added dtor for sub_bitmap 000001f5c9ae1c40, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.30875] added dtor for sub_bitmap 000001f5c9ae2f80, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.30901] added dtor for sub_bitmap 000001f5c9ae3140, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.30934] added dtor for sub_bitmap 000001f5c9ae26c0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.30957] added dtor for sub_bitmap 000001f5c9ae34c0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.30995] added dtor for sub_bitmap 000001f5c9ae1e00, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.31021] added dtor for sub_bitmap 000001f5c9ae2a40, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.31051] added dtor for sub_bitmap 000001f5c9ae2500, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.31088] added dtor for sub_bitmap 000001f5c9ae2180, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.31130] added dtor for sub_bitmap 000001f5c9ae2c00, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.31156] added dtor for sub_bitmap 000001f5c9ae3300, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.31197] added dtor for sub_bitmap 000001f5c9ae1a80, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.31221] added dtor for sub_bitmap 000001f5c9ae2340, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.31244] added dtor for sub_bitmap 000001f5c9ae1700, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.31279] added dtor for sub_bitmap 000001f5c9ae18c0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.31306] added dtor for sub_bitmap 000001f5c9ae2dc0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.31340] added dtor for sub_bitmap 000001f5c9ae1fc0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.31373] added dtor for sub_bitmap 000001f5c9ae4890, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.31401] added dtor for sub_bitmap 000001f5c9ae4350, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.31428] added dtor for sub_bitmap 000001f5c9ae3a90, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.31466] added dtor for sub_bitmap 000001f5c9ae3e10, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.31493] added dtor for sub_bitmap 000001f5c9ae4a50, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.31535] added dtor for sub_bitmap 000001f5c9ae38d0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.31611] added dtor for sub_bitmap 000001f5c9ae3fd0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.31669] added dtor for sub_bitmap 000001f5c9ae4c10, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.31728] added dtor for sub_bitmap 000001f5c9ae3c50, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.31776] added dtor for sub_bitmap 000001f5c9ae4dd0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.31808] added dtor for sub_bitmap 000001f5c9ae54d0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.31876] added dtor for sub_bitmap 000001f5c9ae4f90, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.31922] added dtor for sub_bitmap 000001f5c9ae4190, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.31951] added dtor for sub_bitmap 000001f5c9ae3710, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.31987] added dtor for sub_bitmap 000001f5c9ae5310, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.32014] added dtor for sub_bitmap 000001f5c9ae5150, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.32048] added dtor for sub_bitmap 000001f5c9ae4510, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.32074] added dtor for sub_bitmap 000001f5c9ae46d0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.32102] added dtor for sub_bitmap 000001f5c9ae6c20, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.32137] added dtor for sub_bitmap 000001f5c9ae6520, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.32164] added dtor for sub_bitmap 000001f5c9ae6fa0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.32197] added dtor for sub_bitmap 000001f5c9ae6360, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.32223] added dtor for sub_bitmap 000001f5c9ae66e0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.32254] added dtor for sub_bitmap 000001f5c9ae74e0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.32287] added dtor for sub_bitmap 000001f5c9ae5e20, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.32320] added dtor for sub_bitmap 000001f5c9ae58e0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.32350] added dtor for sub_bitmap 000001f5c9ae6de0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.32387] added dtor for sub_bitmap 000001f5c9ae7160, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.32419] added dtor for sub_bitmap 000001f5c9ae7320, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.32445] added dtor for sub_bitmap 000001f5c9ae5c60, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.32471] added dtor for sub_bitmap 000001f5c9ae68a0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.32505] added dtor for sub_bitmap 000001f5c9ae5720, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.32530] added dtor for sub_bitmap 000001f5c9ae6a60, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.32566] added dtor for sub_bitmap 000001f5c9ae5aa0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.32589] added dtor for sub_bitmap 000001f5c9ae5fe0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.32622] added dtor for sub_bitmap 000001f5c9ae61a0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.32651] added dtor for sub_bitmap 000001f5c9ae81b0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.32679] added dtor for sub_bitmap 000001f5c9ae7ff0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.32706] added dtor for sub_bitmap 000001f5c9ae8fb0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.32739] added dtor for sub_bitmap 000001f5c9ae8a70, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.32764] added dtor for sub_bitmap 000001f5c9ae88b0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.32800] added dtor for sub_bitmap 000001f5c9ae7e30, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.32825] added dtor for sub_bitmap 000001f5c9ae8c30, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.32850] added dtor for sub_bitmap 000001f5c9ae9170, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.32886] added dtor for sub_bitmap 000001f5c9ae8370, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.32909] added dtor for sub_bitmap 000001f5c9ae7ab0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.32946] added dtor for sub_bitmap 000001f5c9ae8530, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.32972] added dtor for sub_bitmap 000001f5c9ae86f0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.33012] added dtor for sub_bitmap 000001f5c9ae7c70, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.33058] added dtor for sub_bitmap 000001f5c9ae8df0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.33103] added dtor for sub_bitmap 000001f5c9ae9330, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.33132] added dtor for sub_bitmap 000001f5c9ae94f0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.33172] added dtor for sub_bitmap 000001f5c9ae7730, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.33198] added dtor for sub_bitmap 000001f5c9ae78f0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.33255] added dtor for sub_bitmap 000001f5c9aea000, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.33292] added dtor for sub_bitmap 000001f5c9aea540, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.33342] added dtor for sub_bitmap 000001f5c9aea1c0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.33404] added dtor for sub_bitmap 000001f5c9aea380, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.33528] added dtor for sub_bitmap 000001f5c9aeafc0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.33584] added dtor for sub_bitmap 000001f5c9aeb500, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.33615] added dtor for sub_bitmap 000001f5c9aea700, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.33659] added dtor for sub_bitmap 000001f5c9aea8c0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.33696] added dtor for sub_bitmap 000001f5c9aeb180, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.33734] added dtor for sub_bitmap 000001f5c9ae9ac0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.33762] added dtor for sub_bitmap 000001f5c9ae9e40, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.33797] added dtor for sub_bitmap 000001f5c9aeb340, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.33884] added dtor for sub_bitmap 000001f5c9ae9900, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.33921] added dtor for sub_bitmap 000001f5c9aeaa80, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.33952] added dtor for sub_bitmap 000001f5c9ae9c80, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.33992] added dtor for sub_bitmap 000001f5c9aeac40, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.34018] added dtor for sub_bitmap 000001f5c9ae9740, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.34056] added dtor for sub_bitmap 000001f5c9aeae00, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.34084] added dtor for sub_bitmap 000001f5c9aec820, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.34111] added dtor for sub_bitmap 000001f5c9aecf20, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.34147] added dtor for sub_bitmap 000001f5c9aec9e0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.34173] added dtor for sub_bitmap 000001f5c9aecba0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.34219] added dtor for sub_bitmap 000001f5c9aecd60, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.34254] added dtor for sub_bitmap 000001f5c9aed0e0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.34278] added dtor for sub_bitmap 000001f5c9aed2a0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.34303] added dtor for sub_bitmap 000001f5c9aed460, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.34337] added dtor for sub_bitmap 000001f5c9aed620, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.34366] added dtor for sub_bitmap 000001f5c9aed7e0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.34405] added dtor for sub_bitmap 000001f5c9aebf60, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.34441] added dtor for sub_bitmap 000001f5c9aed9a0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.34467] added dtor for sub_bitmap 000001f5c9aedb60, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.34493] added dtor for sub_bitmap 000001f5c9aec120, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.34524] added dtor for sub_bitmap 000001f5c9aedd20, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.34549] added dtor for sub_bitmap 000001f5c9aec2e0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.34575] added dtor for sub_bitmap 000001f5c9aec4a0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.34605] added dtor for sub_bitmap 000001f5c9aec660, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.34636] added dtor for sub_bitmap 000001f5cef37ae0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.34668] added dtor for sub_bitmap 000001f5cef357e0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.34704] added dtor for sub_bitmap 000001f5cef360a0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.34737] added dtor for sub_bitmap 000001f5cef38020, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.34774] added dtor for sub_bitmap 000001f5cef36960, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.34820] added dtor for sub_bitmap 000001f5cef36ce0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.34861] added dtor for sub_bitmap 000001f5cef365e0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.34895] added dtor for sub_bitmap 000001f5cef37920, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.34933] added dtor for sub_bitmap 000001f5cef381e0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.34963] added dtor for sub_bitmap 000001f5cef36420, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.35002] added dtor for sub_bitmap 000001f5cef37ca0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.35079] added dtor for sub_bitmap 000001f5cef36260, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.35154] added dtor for sub_bitmap 000001f5cef373e0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.35218] added dtor for sub_bitmap 000001f5cef37e60, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.35259] added dtor for sub_bitmap 000001f5cef36ea0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.35292] added dtor for sub_bitmap 000001f5cef35ee0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.35332] added dtor for sub_bitmap 000001f5cef388e0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.35375] added dtor for sub_bitmap 000001f5cef38aa0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.35403] added dtor for sub_bitmap 000001f5cef36b20, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.35432] added dtor for sub_bitmap 000001f5cef352a0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.35458] added dtor for sub_bitmap 000001f5cef38720, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.35495] added dtor for sub_bitmap 000001f5cef367a0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.35522] added dtor for sub_bitmap 000001f5cef375a0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.35546] added dtor for sub_bitmap 000001f5cef359a0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.35571] added dtor for sub_bitmap 000001f5cef35b60, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.35599] added dtor for sub_bitmap 000001f5cef35620, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.35627] added dtor for sub_bitmap 000001f5cef383a0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.35652] added dtor for sub_bitmap 000001f5cef34d60, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.35686] added dtor for sub_bitmap 000001f5cef34f20, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.35713] added dtor for sub_bitmap 000001f5cef37060, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.35747] added dtor for sub_bitmap 000001f5cef37220, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.35783] added dtor for sub_bitmap 000001f5cef350e0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.35814] added dtor for sub_bitmap 000001f5cef38560, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.35852] added dtor for sub_bitmap 000001f5cef37760, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.35878] added dtor for sub_bitmap 000001f5cef35460, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.35902] added dtor for sub_bitmap 000001f5cef35d20, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.35929] added dtor for sub_bitmap 000001f5cef3abc0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.35956] added dtor for sub_bitmap 000001f5cef3b480, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.35984] added dtor for sub_bitmap 000001f5cef39340, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.36008] added dtor for sub_bitmap 000001f5cef3cd00, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.36044] added dtor for sub_bitmap 000001f5cef3b2c0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.36072] added dtor for sub_bitmap 000001f5cef3c600, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.36097] added dtor for sub_bitmap 000001f5cef3c280, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.36124] added dtor for sub_bitmap 000001f5cef3a300, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.36153] added dtor for sub_bitmap 000001f5cef3ad80, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.36177] added dtor for sub_bitmap 000001f5cef39500, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.36212] added dtor for sub_bitmap 000001f5cef3bd40, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.36243] added dtor for sub_bitmap 000001f5cef3b9c0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.36268] added dtor for sub_bitmap 000001f5cef3bb80, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.36294] added dtor for sub_bitmap 000001f5cef3b100, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.36338] added dtor for sub_bitmap 000001f5cef39880, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.36366] added dtor for sub_bitmap 000001f5cef3af40, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.36405] added dtor for sub_bitmap 000001f5cef3c980, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.36434] added dtor for sub_bitmap 000001f5cef3bf00, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.36461] added dtor for sub_bitmap 000001f5cef3b640, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.36503] added dtor for sub_bitmap 000001f5cef3b800, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.36576] added dtor for sub_bitmap 000001f5cef3c440, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.36634] added dtor for sub_bitmap 000001f5cef3cec0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.36681] added dtor for sub_bitmap 000001f5cef3a4c0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.36717] added dtor for sub_bitmap 000001f5cef3a680, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.36770] added dtor for sub_bitmap 000001f5cef39180, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.36811] added dtor for sub_bitmap 000001f5cef3c7c0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.36846] added dtor for sub_bitmap 000001f5cef3c0c0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.36905] added dtor for sub_bitmap 000001f5cef396c0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.36940] added dtor for sub_bitmap 000001f5cef3cb40, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.36979] added dtor for sub_bitmap 000001f5cef3a840, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.37004] added dtor for sub_bitmap 000001f5cef39a40, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.37049] added dtor for sub_bitmap 000001f5cef39c00, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.37076] added dtor for sub_bitmap 000001f5cef39dc0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.37113] added dtor for sub_bitmap 000001f5cef39f80, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.37137] added dtor for sub_bitmap 000001f5cef3a140, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.37163] added dtor for sub_bitmap 000001f5cef3aa00, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.37201] added dtor for sub_bitmap 000001f5cef3e370, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.37227] added dtor for sub_bitmap 000001f5cef40670, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.37264] added dtor for sub_bitmap 000001f5cef3e530, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.37309] added dtor for sub_bitmap 000001f5cef3f330, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.37334] added dtor for sub_bitmap 000001f5cef3e6f0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.37368] added dtor for sub_bitmap 000001f5cef3fa30, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.37396] added dtor for sub_bitmap 000001f5cef3ea70, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.37432] added dtor for sub_bitmap 000001f5cef402f0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.37459] added dtor for sub_bitmap 000001f5cef40f30, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.37494] added dtor for sub_bitmap 000001f5cef3fbf0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.37519] added dtor for sub_bitmap 000001f5cef3e8b0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.37552] added dtor for sub_bitmap 000001f5cef40830, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.37577] added dtor for sub_bitmap 000001f5cef3e1b0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.37609] added dtor for sub_bitmap 000001f5cef40130, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.37634] added dtor for sub_bitmap 000001f5cef41470, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.37677] added dtor for sub_bitmap 000001f5cef3ec30, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.37702] added dtor for sub_bitmap 000001f5cef404b0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.37741] added dtor for sub_bitmap 000001f5cef41ef0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.37767] added dtor for sub_bitmap 000001f5cef3efb0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.37800] added dtor for sub_bitmap 000001f5cef417f0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.37825] added dtor for sub_bitmap 000001f5cef3fdb0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.37858] added dtor for sub_bitmap 000001f5cef3edf0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.37882] added dtor for sub_bitmap 000001f5cef3f6b0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.37909] added dtor for sub_bitmap 000001f5cef3f170, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.37949] added dtor for sub_bitmap 000001f5cef3f4f0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.37974] added dtor for sub_bitmap 000001f5cef3ff70, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.38009] added dtor for sub_bitmap 000001f5cef409f0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.38047] added dtor for sub_bitmap 000001f5cef3f870, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.38087] added dtor for sub_bitmap 000001f5cef40bb0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.38156] added dtor for sub_bitmap 000001f5cef40d70, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.38209] added dtor for sub_bitmap 000001f5cef410f0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.38239] added dtor for sub_bitmap 000001f5cef412b0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.38308] added dtor for sub_bitmap 000001f5cef41630, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.38365] added dtor for sub_bitmap 000001f5cef419b0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.38434] added dtor for sub_bitmap 000001f5cef41b70, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.38487] added dtor for sub_bitmap 000001f5cef41d30, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.38520] added dtor for sub_bitmap 000001f5cef45210, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.38564] added dtor for sub_bitmap 000001f5cef42d50, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.38590] added dtor for sub_bitmap 000001f5cef453d0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.38624] added dtor for sub_bitmap 000001f5cef44790, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.38661] added dtor for sub_bitmap 000001f5cef45910, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.38688] added dtor for sub_bitmap 000001f5cef43990, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.38730] added dtor for sub_bitmap 000001f5cef43b50, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.38756] added dtor for sub_bitmap 000001f5cef44090, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.38787] added dtor for sub_bitmap 000001f5cef45ad0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.38815] added dtor for sub_bitmap 000001f5cef44950, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.38846] added dtor for sub_bitmap 000001f5cef44250, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.38882] added dtor for sub_bitmap 000001f5cef43450, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.38906] added dtor for sub_bitmap 000001f5cef43d10, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.38945] added dtor for sub_bitmap 000001f5cef43ed0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.38970] added dtor for sub_bitmap 000001f5cef445d0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.38994] added dtor for sub_bitmap 000001f5cef45590, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.39017] added dtor for sub_bitmap 000001f5cef45750, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.39048] added dtor for sub_bitmap 000001f5cef45c90, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.39082] added dtor for sub_bitmap 000001f5cef43610, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.39109] added dtor for sub_bitmap 000001f5cef44b10, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.39143] added dtor for sub_bitmap 000001f5cef461d0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.39173] added dtor for sub_bitmap 000001f5cef44cd0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.39200] added dtor for sub_bitmap 000001f5cef44e90, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.39232] added dtor for sub_bitmap 000001f5cef437d0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.39256] added dtor for sub_bitmap 000001f5cef45050, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.39289] added dtor for sub_bitmap 000001f5cef429d0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.39314] added dtor for sub_bitmap 000001f5cef45e50, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.39338] added dtor for sub_bitmap 000001f5cef44410, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.39363] added dtor for sub_bitmap 000001f5cef46010, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.39386] added dtor for sub_bitmap 000001f5cef46390, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.39420] added dtor for sub_bitmap 000001f5cef430d0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.39447] added dtor for sub_bitmap 000001f5cef46550, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.39471] added dtor for sub_bitmap 000001f5cef46710, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.39495] added dtor for sub_bitmap 000001f5cef42b90, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.39522] added dtor for sub_bitmap 000001f5cef42f10, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.39547] added dtor for sub_bitmap 000001f5cef43290, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.39585] added dtor for sub_bitmap 000001f5cef4a180, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.39615] added dtor for sub_bitmap 000001f5cef483c0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.39645] added dtor for sub_bitmap 000001f5cef4b840, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.39688] added dtor for sub_bitmap 000001f5cef49700, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.39729] added dtor for sub_bitmap 000001f5cef49fc0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.39765] added dtor for sub_bitmap 000001f5cef49540, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.39804] added dtor for sub_bitmap 000001f5cef48580, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.39831] added dtor for sub_bitmap 000001f5cef4a6c0, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.39876] added dtor for sub_bitmap 000001f5cef4a880, func 00007ffd21c11bf8
+dtor     D               dtor.c:196  _al_register_destructor          [   0.39907] added dtor for sub_bitmap 000001f5cef4aa40, func 00007ffd21c11bf8
+dtor     D               dtor.c:227  _al_unregister_destructor        [   0.39940] removed dtor for bitmap 000001f5c9abee70
+dtor     D               dtor.c:196  _al_register_destructor          [   0.39988] added dtor for font 000001f5c9aa3c70, func 00007ffd21d64a10
+dtor     D               dtor.c:227  _al_unregister_destructor        [   0.40099] removed dtor for bitmap 000001f5c9aa51b0
+d3d      D          d3d_bmp.cpp:539  _al_d3d_sync_bitmap              [   0.46970] _al_d3d_sync_bitmap (system) ref count == 1
+d3d      D          d3d_bmp.cpp:545  _al_d3d_sync_bitmap              [   0.47038] _al_d3d_sync_bitmap (video) ref count == 1
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.40798] removed dtor for sample 000001f5c9a07910
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.40907] removed dtor for font 000001f5c9aa3c70
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.41014] removed dtor for sub_bitmap 000001f5c9ad90c0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.41107] removed dtor for sub_bitmap 000001f5c9ad9280
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.41209] removed dtor for sub_bitmap 000001f5c9ad9440
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.41312] removed dtor for sub_bitmap 000001f5c9ad9600
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.41410] removed dtor for sub_bitmap 000001f5c9ad97c0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.41513] removed dtor for sub_bitmap 000001f5c9ad9980
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.41611] removed dtor for sub_bitmap 000001f5c9ad9b40
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.41699] removed dtor for sub_bitmap 000001f5c9adccc0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.41780] removed dtor for sub_bitmap 000001f5cef33680
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.41884] removed dtor for sub_bitmap 000001f5cef33840
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.41965] removed dtor for sub_bitmap 000001f5cef33a00
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.42030] removed dtor for sub_bitmap 000001f5cef33bc0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.42070] removed dtor for sub_bitmap 000001f5cef33d80
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.42115] removed dtor for sub_bitmap 000001f5cef33f40
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.42173] removed dtor for sub_bitmap 000001f5c9ad9d50
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.42218] removed dtor for sub_bitmap 000001f5c9ada7d0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.42270] removed dtor for sub_bitmap 000001f5c9ad9f10
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.42310] removed dtor for sub_bitmap 000001f5c9ada990
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.42362] removed dtor for sub_bitmap 000001f5c9ada0d0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.42551] removed dtor for sub_bitmap 000001f5c9ada290
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.42587] removed dtor for sub_bitmap 000001f5c9ada450
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.42620] removed dtor for sub_bitmap 000001f5c9ada610
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.42655] removed dtor for sub_bitmap 000001f5c9ade590
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.42717] removed dtor for sub_bitmap 000001f5c9ade050
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.42764] removed dtor for sub_bitmap 000001f5c9add090
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.42800] removed dtor for sub_bitmap 000001f5c9ade3d0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.42837] removed dtor for sub_bitmap 000001f5c9adead0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.42954] removed dtor for sub_bitmap 000001f5c9ade210
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.42991] removed dtor for sub_bitmap 000001f5c9addb10
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.43067] removed dtor for sub_bitmap 000001f5c9add250
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.43105] removed dtor for sub_bitmap 000001f5c9adec90
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.43141] removed dtor for sub_bitmap 000001f5c9ade750
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.43179] removed dtor for sub_bitmap 000001f5c9ade910
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.43214] removed dtor for sub_bitmap 000001f5c9add410
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.43245] removed dtor for sub_bitmap 000001f5c9adced0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.43269] removed dtor for sub_bitmap 000001f5c9add950
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.43298] removed dtor for sub_bitmap 000001f5c9add5d0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.43324] removed dtor for sub_bitmap 000001f5c9add790
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.43364] removed dtor for sub_bitmap 000001f5c9addcd0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.43400] removed dtor for sub_bitmap 000001f5c9adde90
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.43459] removed dtor for sub_bitmap 000001f5c9ae0330
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.43486] removed dtor for sub_bitmap 000001f5c9adf6f0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.43513] removed dtor for sub_bitmap 000001f5c9ae0170
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.43564] removed dtor for sub_bitmap 000001f5c9ae0bf0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.43598] removed dtor for sub_bitmap 000001f5c9adfc30
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.43630] removed dtor for sub_bitmap 000001f5c9adfdf0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.43662] removed dtor for sub_bitmap 000001f5c9ae0870
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.43689] removed dtor for sub_bitmap 000001f5c9ae0f70
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.43714] removed dtor for sub_bitmap 000001f5c9ae04f0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.43739] removed dtor for sub_bitmap 000001f5c9ae0a30
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.43778] removed dtor for sub_bitmap 000001f5c9ae0db0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.43806] removed dtor for sub_bitmap 000001f5c9adf8b0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.43829] removed dtor for sub_bitmap 000001f5c9ae06b0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.43851] removed dtor for sub_bitmap 000001f5c9ae1130
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.43888] removed dtor for sub_bitmap 000001f5c9adfa70
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.43930] removed dtor for sub_bitmap 000001f5c9ae12f0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.43954] removed dtor for sub_bitmap 000001f5c9adffb0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.43983] removed dtor for sub_bitmap 000001f5c9ae14b0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.44017] removed dtor for sub_bitmap 000001f5c9ae2880
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.44041] removed dtor for sub_bitmap 000001f5c9ae1c40
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.44065] removed dtor for sub_bitmap 000001f5c9ae2f80
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.44089] removed dtor for sub_bitmap 000001f5c9ae3140
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.44115] removed dtor for sub_bitmap 000001f5c9ae26c0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.44139] removed dtor for sub_bitmap 000001f5c9ae34c0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.44161] removed dtor for sub_bitmap 000001f5c9ae1e00
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.44185] removed dtor for sub_bitmap 000001f5c9ae2a40
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.44207] removed dtor for sub_bitmap 000001f5c9ae2500
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.44229] removed dtor for sub_bitmap 000001f5c9ae2180
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.44251] removed dtor for sub_bitmap 000001f5c9ae2c00
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.44286] removed dtor for sub_bitmap 000001f5c9ae3300
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.44312] removed dtor for sub_bitmap 000001f5c9ae1a80
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.44340] removed dtor for sub_bitmap 000001f5c9ae2340
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.44363] removed dtor for sub_bitmap 000001f5c9ae1700
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.44391] removed dtor for sub_bitmap 000001f5c9ae18c0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.44418] removed dtor for sub_bitmap 000001f5c9ae2dc0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.44442] removed dtor for sub_bitmap 000001f5c9ae1fc0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.44465] removed dtor for sub_bitmap 000001f5c9ae4890
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.44491] removed dtor for sub_bitmap 000001f5c9ae4350
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.44515] removed dtor for sub_bitmap 000001f5c9ae3a90
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.44569] removed dtor for sub_bitmap 000001f5c9ae3e10
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.44596] removed dtor for sub_bitmap 000001f5c9ae4a50
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.44620] removed dtor for sub_bitmap 000001f5c9ae38d0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.44662] removed dtor for sub_bitmap 000001f5c9ae3fd0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.44687] removed dtor for sub_bitmap 000001f5c9ae4c10
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.44712] removed dtor for sub_bitmap 000001f5c9ae3c50
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.44739] removed dtor for sub_bitmap 000001f5c9ae4dd0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.44763] removed dtor for sub_bitmap 000001f5c9ae54d0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.44789] removed dtor for sub_bitmap 000001f5c9ae4f90
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.44819] removed dtor for sub_bitmap 000001f5c9ae4190
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.44850] removed dtor for sub_bitmap 000001f5c9ae3710
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.44879] removed dtor for sub_bitmap 000001f5c9ae5310
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.44905] removed dtor for sub_bitmap 000001f5c9ae5150
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.44929] removed dtor for sub_bitmap 000001f5c9ae4510
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.44972] removed dtor for sub_bitmap 000001f5c9ae46d0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.44999] removed dtor for sub_bitmap 000001f5c9ae6c20
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.45037] removed dtor for sub_bitmap 000001f5c9ae6520
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.45093] removed dtor for sub_bitmap 000001f5c9ae6fa0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.45130] removed dtor for sub_bitmap 000001f5c9ae6360
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.45162] removed dtor for sub_bitmap 000001f5c9ae66e0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.45211] removed dtor for sub_bitmap 000001f5c9ae74e0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.45252] removed dtor for sub_bitmap 000001f5c9ae5e20
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.45288] removed dtor for sub_bitmap 000001f5c9ae58e0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.45352] removed dtor for sub_bitmap 000001f5c9ae6de0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.45399] removed dtor for sub_bitmap 000001f5c9ae7160
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.45448] removed dtor for sub_bitmap 000001f5c9ae7320
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.45485] removed dtor for sub_bitmap 000001f5c9ae5c60
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.45521] removed dtor for sub_bitmap 000001f5c9ae68a0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.45557] removed dtor for sub_bitmap 000001f5c9ae5720
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.45590] removed dtor for sub_bitmap 000001f5c9ae6a60
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.45656] removed dtor for sub_bitmap 000001f5c9ae5aa0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.45693] removed dtor for sub_bitmap 000001f5c9ae5fe0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.45727] removed dtor for sub_bitmap 000001f5c9ae61a0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.45763] removed dtor for sub_bitmap 000001f5c9ae81b0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.45807] removed dtor for sub_bitmap 000001f5c9ae7ff0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.45842] removed dtor for sub_bitmap 000001f5c9ae8fb0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.45879] removed dtor for sub_bitmap 000001f5c9ae8a70
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.45915] removed dtor for sub_bitmap 000001f5c9ae88b0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.45949] removed dtor for sub_bitmap 000001f5c9ae7e30
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.45987] removed dtor for sub_bitmap 000001f5c9ae8c30
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.46021] removed dtor for sub_bitmap 000001f5c9ae9170
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.46055] removed dtor for sub_bitmap 000001f5c9ae8370
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.46094] removed dtor for sub_bitmap 000001f5c9ae7ab0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.46132] removed dtor for sub_bitmap 000001f5c9ae8530
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.46196] removed dtor for sub_bitmap 000001f5c9ae86f0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.46229] removed dtor for sub_bitmap 000001f5c9ae7c70
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.46292] removed dtor for sub_bitmap 000001f5c9ae8df0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.46326] removed dtor for sub_bitmap 000001f5c9ae9330
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.46363] removed dtor for sub_bitmap 000001f5c9ae94f0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.46396] removed dtor for sub_bitmap 000001f5c9ae7730
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.46430] removed dtor for sub_bitmap 000001f5c9ae78f0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.46475] removed dtor for sub_bitmap 000001f5c9aea000
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.46518] removed dtor for sub_bitmap 000001f5c9aea540
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.46553] removed dtor for sub_bitmap 000001f5c9aea1c0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.46600] removed dtor for sub_bitmap 000001f5c9aea380
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.46634] removed dtor for sub_bitmap 000001f5c9aeafc0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.46667] removed dtor for sub_bitmap 000001f5c9aeb500
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.46699] removed dtor for sub_bitmap 000001f5c9aea700
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.46734] removed dtor for sub_bitmap 000001f5c9aea8c0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.46772] removed dtor for sub_bitmap 000001f5c9aeb180
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.46808] removed dtor for sub_bitmap 000001f5c9ae9ac0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.46841] removed dtor for sub_bitmap 000001f5c9ae9e40
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.46884] removed dtor for sub_bitmap 000001f5c9aeb340
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.46927] removed dtor for sub_bitmap 000001f5c9ae9900
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.46991] removed dtor for sub_bitmap 000001f5c9aeaa80
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.47029] removed dtor for sub_bitmap 000001f5c9ae9c80
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.47066] removed dtor for sub_bitmap 000001f5c9aeac40
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.47099] removed dtor for sub_bitmap 000001f5c9ae9740
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.47136] removed dtor for sub_bitmap 000001f5c9aeae00
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.47179] removed dtor for sub_bitmap 000001f5c9aec820
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.47212] removed dtor for sub_bitmap 000001f5c9aecf20
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.47249] removed dtor for sub_bitmap 000001f5c9aec9e0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.47286] removed dtor for sub_bitmap 000001f5c9aecba0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.47325] removed dtor for sub_bitmap 000001f5c9aecd60
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.47393] removed dtor for sub_bitmap 000001f5c9aed0e0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.47430] removed dtor for sub_bitmap 000001f5c9aed2a0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.47469] removed dtor for sub_bitmap 000001f5c9aed460
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.47505] removed dtor for sub_bitmap 000001f5c9aed620
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.47536] removed dtor for sub_bitmap 000001f5c9aed7e0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.47595] removed dtor for sub_bitmap 000001f5c9aebf60
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.47629] removed dtor for sub_bitmap 000001f5c9aed9a0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.47662] removed dtor for sub_bitmap 000001f5c9aedb60
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.47707] removed dtor for sub_bitmap 000001f5c9aec120
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.47739] removed dtor for sub_bitmap 000001f5c9aedd20
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.47772] removed dtor for sub_bitmap 000001f5c9aec2e0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.47817] removed dtor for sub_bitmap 000001f5c9aec4a0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.47858] removed dtor for sub_bitmap 000001f5c9aec660
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.47892] removed dtor for sub_bitmap 000001f5cef37ae0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.47939] removed dtor for sub_bitmap 000001f5cef357e0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.47977] removed dtor for sub_bitmap 000001f5cef360a0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.48016] removed dtor for sub_bitmap 000001f5cef38020
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.48068] removed dtor for sub_bitmap 000001f5cef36960
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.48110] removed dtor for sub_bitmap 000001f5cef36ce0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.48150] removed dtor for sub_bitmap 000001f5cef365e0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.48199] removed dtor for sub_bitmap 000001f5cef37920
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.48236] removed dtor for sub_bitmap 000001f5cef381e0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.48272] removed dtor for sub_bitmap 000001f5cef36420
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.48327] removed dtor for sub_bitmap 000001f5cef37ca0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.48374] removed dtor for sub_bitmap 000001f5cef36260
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.48410] removed dtor for sub_bitmap 000001f5cef373e0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.48476] removed dtor for sub_bitmap 000001f5cef37e60
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.48526] removed dtor for sub_bitmap 000001f5cef36ea0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.48567] removed dtor for sub_bitmap 000001f5cef35ee0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.48604] removed dtor for sub_bitmap 000001f5cef388e0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.48635] removed dtor for sub_bitmap 000001f5cef38aa0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.48672] removed dtor for sub_bitmap 000001f5cef36b20
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.48706] removed dtor for sub_bitmap 000001f5cef352a0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.48745] removed dtor for sub_bitmap 000001f5cef38720
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.48778] removed dtor for sub_bitmap 000001f5cef367a0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.48814] removed dtor for sub_bitmap 000001f5cef375a0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.48851] removed dtor for sub_bitmap 000001f5cef359a0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.48888] removed dtor for sub_bitmap 000001f5cef35b60
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.48922] removed dtor for sub_bitmap 000001f5cef35620
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.48957] removed dtor for sub_bitmap 000001f5cef383a0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.48996] removed dtor for sub_bitmap 000001f5cef34d60
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.49029] removed dtor for sub_bitmap 000001f5cef34f20
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.49061] removed dtor for sub_bitmap 000001f5cef37060
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.49093] removed dtor for sub_bitmap 000001f5cef37220
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.49127] removed dtor for sub_bitmap 000001f5cef350e0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.49164] removed dtor for sub_bitmap 000001f5cef38560
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.49197] removed dtor for sub_bitmap 000001f5cef37760
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.49232] removed dtor for sub_bitmap 000001f5cef35460
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.49291] removed dtor for sub_bitmap 000001f5cef35d20
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.49326] removed dtor for sub_bitmap 000001f5cef3abc0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.49360] removed dtor for sub_bitmap 000001f5cef3b480
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.49394] removed dtor for sub_bitmap 000001f5cef39340
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.49428] removed dtor for sub_bitmap 000001f5cef3cd00
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.49461] removed dtor for sub_bitmap 000001f5cef3b2c0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.49495] removed dtor for sub_bitmap 000001f5cef3c600
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.49536] removed dtor for sub_bitmap 000001f5cef3c280
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.49567] removed dtor for sub_bitmap 000001f5cef3a300
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.49620] removed dtor for sub_bitmap 000001f5cef3ad80
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.49660] removed dtor for sub_bitmap 000001f5cef39500
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.49715] removed dtor for sub_bitmap 000001f5cef3bd40
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.49767] removed dtor for sub_bitmap 000001f5cef3b9c0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.49799] removed dtor for sub_bitmap 000001f5cef3bb80
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.49832] removed dtor for sub_bitmap 000001f5cef3b100
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.49905] removed dtor for sub_bitmap 000001f5cef39880
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.49940] removed dtor for sub_bitmap 000001f5cef3af40
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.49985] removed dtor for sub_bitmap 000001f5cef3c980
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.50046] removed dtor for sub_bitmap 000001f5cef3bf00
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.50083] removed dtor for sub_bitmap 000001f5cef3b640
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.50116] removed dtor for sub_bitmap 000001f5cef3b800
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.50151] removed dtor for sub_bitmap 000001f5cef3c440
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.50192] removed dtor for sub_bitmap 000001f5cef3cec0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.50226] removed dtor for sub_bitmap 000001f5cef3a4c0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.50262] removed dtor for sub_bitmap 000001f5cef3a680
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.50301] removed dtor for sub_bitmap 000001f5cef39180
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.50337] removed dtor for sub_bitmap 000001f5cef3c7c0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.50373] removed dtor for sub_bitmap 000001f5cef3c0c0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.50412] removed dtor for sub_bitmap 000001f5cef396c0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.50447] removed dtor for sub_bitmap 000001f5cef3cb40
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.50482] removed dtor for sub_bitmap 000001f5cef3a840
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.50518] removed dtor for sub_bitmap 000001f5cef39a40
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.50570] removed dtor for sub_bitmap 000001f5cef39c00
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.50605] removed dtor for sub_bitmap 000001f5cef39dc0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.50672] removed dtor for sub_bitmap 000001f5cef39f80
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.50706] removed dtor for sub_bitmap 000001f5cef3a140
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.50759] removed dtor for sub_bitmap 000001f5cef3aa00
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.50804] removed dtor for sub_bitmap 000001f5cef3e370
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.50841] removed dtor for sub_bitmap 000001f5cef40670
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.50876] removed dtor for sub_bitmap 000001f5cef3e530
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.50908] removed dtor for sub_bitmap 000001f5cef3f330
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.50948] removed dtor for sub_bitmap 000001f5cef3e6f0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.50982] removed dtor for sub_bitmap 000001f5cef3fa30
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.51018] removed dtor for sub_bitmap 000001f5cef3ea70
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.51058] removed dtor for sub_bitmap 000001f5cef402f0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.51093] removed dtor for sub_bitmap 000001f5cef40f30
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.51130] removed dtor for sub_bitmap 000001f5cef3fbf0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.51166] removed dtor for sub_bitmap 000001f5cef3e8b0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.51203] removed dtor for sub_bitmap 000001f5cef40830
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.51238] removed dtor for sub_bitmap 000001f5cef3e1b0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.51271] removed dtor for sub_bitmap 000001f5cef40130
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.51308] removed dtor for sub_bitmap 000001f5cef41470
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.51345] removed dtor for sub_bitmap 000001f5cef3ec30
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.51377] removed dtor for sub_bitmap 000001f5cef404b0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.51408] removed dtor for sub_bitmap 000001f5cef41ef0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.51443] removed dtor for sub_bitmap 000001f5cef3efb0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.51478] removed dtor for sub_bitmap 000001f5cef417f0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.51521] removed dtor for sub_bitmap 000001f5cef3fdb0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.51573] removed dtor for sub_bitmap 000001f5cef3edf0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.51613] removed dtor for sub_bitmap 000001f5cef3f6b0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.51646] removed dtor for sub_bitmap 000001f5cef3f170
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.51679] removed dtor for sub_bitmap 000001f5cef3f4f0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.51719] removed dtor for sub_bitmap 000001f5cef3ff70
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.51755] removed dtor for sub_bitmap 000001f5cef409f0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.51790] removed dtor for sub_bitmap 000001f5cef3f870
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.51825] removed dtor for sub_bitmap 000001f5cef40bb0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.51863] removed dtor for sub_bitmap 000001f5cef40d70
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.51900] removed dtor for sub_bitmap 000001f5cef410f0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.51935] removed dtor for sub_bitmap 000001f5cef412b0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.51975] removed dtor for sub_bitmap 000001f5cef41630
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.52010] removed dtor for sub_bitmap 000001f5cef419b0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.52043] removed dtor for sub_bitmap 000001f5cef41b70
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.52080] removed dtor for sub_bitmap 000001f5cef41d30
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.52114] removed dtor for sub_bitmap 000001f5cef45210
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.52146] removed dtor for sub_bitmap 000001f5cef42d50
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.52179] removed dtor for sub_bitmap 000001f5cef453d0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.52212] removed dtor for sub_bitmap 000001f5cef44790
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.52245] removed dtor for sub_bitmap 000001f5cef45910
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.52276] removed dtor for sub_bitmap 000001f5cef43990
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.52312] removed dtor for sub_bitmap 000001f5cef43b50
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.52351] removed dtor for sub_bitmap 000001f5cef44090
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.52386] removed dtor for sub_bitmap 000001f5cef45ad0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.52424] removed dtor for sub_bitmap 000001f5cef44950
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.52457] removed dtor for sub_bitmap 000001f5cef44250
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.52491] removed dtor for sub_bitmap 000001f5cef43450
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.52522] removed dtor for sub_bitmap 000001f5cef43d10
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.52553] removed dtor for sub_bitmap 000001f5cef43ed0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.52586] removed dtor for sub_bitmap 000001f5cef445d0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.52618] removed dtor for sub_bitmap 000001f5cef45590
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.52650] removed dtor for sub_bitmap 000001f5cef45750
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.52684] removed dtor for sub_bitmap 000001f5cef45c90
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.52720] removed dtor for sub_bitmap 000001f5cef43610
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.52752] removed dtor for sub_bitmap 000001f5cef44b10
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.52782] removed dtor for sub_bitmap 000001f5cef461d0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.52812] removed dtor for sub_bitmap 000001f5cef44cd0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.52856] removed dtor for sub_bitmap 000001f5cef44e90
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.52893] removed dtor for sub_bitmap 000001f5cef437d0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.52929] removed dtor for sub_bitmap 000001f5cef45050
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.52975] removed dtor for sub_bitmap 000001f5cef429d0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.53009] removed dtor for sub_bitmap 000001f5cef45e50
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.53053] removed dtor for sub_bitmap 000001f5cef44410
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.53111] removed dtor for sub_bitmap 000001f5cef46010
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.53149] removed dtor for sub_bitmap 000001f5cef46390
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.53187] removed dtor for sub_bitmap 000001f5cef430d0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.53223] removed dtor for sub_bitmap 000001f5cef46550
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.53260] removed dtor for sub_bitmap 000001f5cef46710
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.53292] removed dtor for sub_bitmap 000001f5cef42b90
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.53326] removed dtor for sub_bitmap 000001f5cef42f10
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.53358] removed dtor for sub_bitmap 000001f5cef43290
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.53392] removed dtor for sub_bitmap 000001f5cef4a180
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.53424] removed dtor for sub_bitmap 000001f5cef483c0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.53457] removed dtor for sub_bitmap 000001f5cef4b840
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.53499] removed dtor for sub_bitmap 000001f5cef49700
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.53532] removed dtor for sub_bitmap 000001f5cef49fc0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.53563] removed dtor for sub_bitmap 000001f5cef49540
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.53596] removed dtor for sub_bitmap 000001f5cef48580
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.53626] removed dtor for sub_bitmap 000001f5cef4a6c0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.53663] removed dtor for sub_bitmap 000001f5cef4a880
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.53695] removed dtor for sub_bitmap 000001f5cef4aa40
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.53729] removed dtor for bitmap 000001f5c9ad8eb0
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.53865] removed dtor for timer 000001f5c9aa5100
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.53907] removed dtor for queue 000001f5c9aa4c80
+d3d      I         d3d_disp.cpp:910  d3d_destroy_display              [  17.53942] destroying display 000001f5c824ce60 (current 0000000000000000)
+d3d      D         d3d_disp.cpp:894  d3d_destroy_display_internals    [  17.54261] waiting for display 000001f5c824ce60's thread to end
+d3d      W         d3d_disp.cpp:603  d3d_destroy_device               [  17.55212] d3d_destroy_device: ref count not 0
+d3d      W         d3d_disp.cpp:603  d3d_destroy_device               [  17.55294] d3d_destroy_device: ref count not 0
+d3d      I         d3d_disp.cpp:1557 d3d_display_thread_proc          [  17.56381] d3d display thread exits
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.56474] removed dtor for sample_instance 000001f5c8247710
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.56575] removed dtor for mixer 000001f5c82475b0
+audio-dsound D           dsound.cpp:539  _dsound_stop_voice               [  17.56644] Stopping voice
+audio-dsound D           dsound.cpp:556  _dsound_stop_voice               [  17.56726] Joining thread
+audio-dsound D           dsound.cpp:562  _dsound_stop_voice               [  17.57054] Joined thread
+audio-dsound D           dsound.cpp:564  _dsound_stop_voice               [  17.57138] Destroying thread
+audio-dsound D           dsound.cpp:566  _dsound_stop_voice               [  17.57242] Thread destroyed
+audio-dsound D           dsound.cpp:573  _dsound_stop_voice               [  17.57309] Releasing buffer
+audio-dsound I           dsound.cpp:577  _dsound_stop_voice               [  17.57384] Voice stopped
+dtor     D               dtor.c:227  _al_unregister_destructor        [  17.57448] removed dtor for voice 000001f5c9a07d80
+audio-dsound D           dsound.cpp:391  _dsound_deallocate_voice         [  17.57508] Deallocating voice
+audio-dsound D           dsound.cpp:396  _dsound_deallocate_voice         [  17.57555] Deallocated voice
+audio-dsound D           dsound.cpp:304  _dsound_close                    [  17.57607] Releasing device
+audio-dsound D           dsound.cpp:309  _dsound_close                    [  17.59283] Released device
+audio-dsound I           dsound.cpp:310  _dsound_close                    [  17.59349] DirectSound closed

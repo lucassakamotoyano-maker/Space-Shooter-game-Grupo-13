@@ -1,0 +1,20 @@
+# Build outputs
+build/
+obj/
+bin/Debug/
+bin/Release/
+*.o
+*.exe
+
+# CMake generated files
+compile_commands.json
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+
+# Runtime-generated files
+ranking.txt
+allegro/bin/ranking.txt
+
+# Windows metadata
+*.Zone.Identifier
